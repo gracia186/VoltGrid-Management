@@ -212,7 +212,7 @@
             >bolt</span
           >
           <span class="font-headline-sm text-headline-sm font-bold text-primary"
-            >GridOps Pro</span
+            >GridAlert</span
           >
         </div>
       </header>
@@ -222,6 +222,10 @@
         class="bg-surface-container-lowest border border-outline-variant rounded-lg shadow-sm flex flex-col overflow-hidden"
      enctype="multipart/form-data" >
       @csrf
+      <input type="hidden" name="latitude" id="latitude">
+
+      <input type="hidden" name="longitude" id="longitude">
+      <input type="hidden" name="origine" value="client">
         <!-- Card Header -->
         <div
           class="px-lg py-md border-b border-outline-variant bg-surface-container-lowest flex items-center gap-sm"
@@ -277,7 +281,7 @@
               <select
                 class="w-full appearance-none px-md py-[10px] pr-10 bg-surface border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface focus:outline-none focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all cursor-pointer"
                 id="incident-category"
-                name="id_categorie"
+                name="id_categorie" required
               >
                 <option disabled="" selected="" value="">
                   Sélectionner une catégorie
@@ -558,5 +562,26 @@
         promptArea.classList.add("flex");
       }
     </script>
+    <script>
+
+navigator.geolocation.getCurrentPosition(
+    function(position){
+
+        document.getElementById('latitude').value =
+            position.coords.latitude;
+
+        document.getElementById('longitude').value =
+            position.coords.longitude;
+
+    },
+
+    function(error){
+
+        console.log("Localisation refusée");
+
+    }
+);
+
+</script>
   </body>
 </html>

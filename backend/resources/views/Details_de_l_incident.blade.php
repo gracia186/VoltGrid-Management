@@ -4,7 +4,7 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Détails de l'incident - GridOps Pro</title>
+    <title>Détails de l'incident - GridAlert</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link
       href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
@@ -182,13 +182,13 @@
         <!-- Inactive -->
         <a
           class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
+          href="/tableau-de-bord"
         >
           <span
             class="material-symbols-outlined text-secondary group-hover:text-primary"
             >dashboard</span
           >
-          <span>Dashboard</span>
+          <span>Tableau de bord</span>
         </a>
         <!-- Active (Incidents context) -->
         <a
@@ -205,7 +205,7 @@
         <!-- Inactive -->
         <a
           class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
+          href="/gestion-des-categories"
         >
           <span
             class="material-symbols-outlined text-secondary group-hover:text-primary"
@@ -215,55 +215,50 @@
         </a>
         <a
           class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
+          href="/gestion-des-agents"
         >
           <span
             class="material-symbols-outlined text-secondary group-hover:text-primary"
             >engineering</span
           >
-          <span>Technical Agents</span>
+          <span> Agents</span>
         </a>
         <a
           class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
+          href="/gestion-des-utilisateurs"
         >
           <span
             class="material-symbols-outlined text-secondary group-hover:text-primary"
             >group</span
           >
-          <span>Users</span>
+          <span>Utilisateurs</span>
         </a>
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
-        >
-          <span
-            class="material-symbols-outlined text-secondary group-hover:text-primary"
-            >assessment</span
-          >
-          <span>Reports</span>
-        </a>
+      
       </div>
       <div
         class="mt-auto border-t border-outline-variant dark:border-outline pt-sm flex flex-col gap-xs"
       >
         <a
           class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
+          href="/profil-administrateur"
         >
           <span
             class="material-symbols-outlined text-secondary group-hover:text-primary"
             >account_circle</span
           >
-          <span>Profile</span>
+          <span>Profil</span>
         </a>
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group text-error hover:text-error-container hover:bg-error/10"
-          href="#"
-        >
-          <span class="material-symbols-outlined text-error">logout</span>
-          <span>Logout</span>
-        </a>
+         <form action="{{ route('deconnexion') }}" method="POST">
+          @csrf
+            <button 
+                type="submit"
+                class="w-full flex items-center gap-md px-md py-sm rounded-lg text-secondary font-body-md hover:bg-surface-container-high transition-colors"
+            >
+                <span class="material-symbols-outlined">logout</span>
+                <span>Déconnexion</span>
+            </button>
+          </a>
+          </form>
       </div>
     </nav>
     <!-- Main Content Area -->
@@ -308,7 +303,7 @@
         <div class="flex items-center gap-md">
           <a
             class="text-secondary hover:text-primary transition-colors flex items-center gap-xs text-body-sm font-body-sm"
-            href="#"
+            href="/tableau-de-bord"
           >
             <span class="material-symbols-outlined text-sm">arrow_back</span>
             Retour à la liste
@@ -325,18 +320,24 @@
           </span>
         </div>
         <div class="flex items-center gap-sm">
-          <button
-            class="px-md py-sm border border-outline rounded-lg text-body-sm font-body-sm text-on-surface hover:bg-surface-variant transition-colors flex items-center gap-xs"
-          >
-            <span class="material-symbols-outlined text-[18px]">edit</span>
-            Modifier
-          </button>
-          <button
-            class="px-md py-sm bg-primary-container text-on-primary rounded-lg text-body-sm font-body-sm font-bold shadow-sm hover:opacity-90 transition-opacity flex items-center gap-xs"
-          >
-            <span class="material-symbols-outlined text-[18px]">gavel</span>
-            Résoudre
-          </button>
+     
+          <div class="flex items-center gap-sm">
+
+            <form action="{{ route('incidents.resoudre', $incident->id_incident) }}" method="POST">
+                @csrf
+                @method('PATCH')
+
+                <button
+                  type="submit"
+                  class="px-md py-sm bg-primary-container text-on-primary rounded-lg text-body-sm font-body-sm font-bold shadow-sm hover:opacity-90 transition-opacity flex items-center gap-xs"
+                >
+                  <span class="material-symbols-outlined text-[18px]">gavel</span>
+                  Résoudre
+                </button>
+
+            </form>
+
+        </div>
         </div>
       </header>
       <!-- Scrollable Content Canvas -->
@@ -388,7 +389,7 @@
                     <p
                       class="font-body-md text-body-md text-on-surface font-semibold"
                     >
-                      Défaillance du transformateur principal - Secteur Nord
+                     {{ $incident->titre }}
                     </p>
                   </div>
                   <div>
@@ -404,7 +405,7 @@
                         class="material-symbols-outlined text-tertiary text-sm"
                         >bolt</span
                       >
-                      Infrastructure Électrique
+                     {{ $incident->categorie->libelle_categorie }}
                     </p>
                   </div>
                   <div>
@@ -414,7 +415,7 @@
                       Date de Signalement
                     </p>
                     <p class="font-body-md text-body-md text-on-surface">
-                      24 Oct 2023, 08:45 AM
+                    {{ $incident->created_at->format('d/m/Y à H:i') }}
                     </p>
                   </div>
                   <div>
@@ -430,7 +431,7 @@
                         class="material-symbols-outlined text-secondary text-sm"
                         >location_on</span
                       >
-                      Sous-station Alpha, Bloc 4
+                    {{ $incident->localisation }}
                     </p>
                   </div>
                   <div class="sm:col-span-2">
@@ -440,14 +441,11 @@
                       Description
                     </p>
                     <p
-                      class="font-body-md text-body-md text-on-surface bg-surface-container-low p-md rounded-DEFAULT border border-outline-variant leading-relaxed"
-                    >
-                      Une surtension inattendue a provoqué le déclenchement des
-                      disjoncteurs principaux de la sous-station Alpha. Les
-                      systèmes de refroidissement secondaires signalent des
-                      températures anormalement élevées. Risque imminent de
-                      coupure de courant pour environ 15 000 foyers si non
-                      résolu dans les 2 heures.
+                    
+                        class="font-body-md text-body-md text-on-surface bg-surface-container-low p-md rounded-DEFAULT border border-outline-variant leading-relaxed break-words"
+                      >   
+                    
+                     {{ $incident->description }}
                     </p>
                   </div>
                 </div>
@@ -462,19 +460,31 @@
                   Photos jointes
                   <span
                     class="text-body-sm text-secondary bg-surface-container py-1 px-2 rounded-DEFAULT"
-                    >3 fichiers</span
+                    >1 fichier</span
                   >
                 </h3>
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-md">
                   <div
-                    class="aspect-video rounded-DEFAULT overflow-hidden border border-outline-variant relative group cursor-pointer"
+                    class="aspect-video rounded-DEFAULT overflow-visible border border-outline-variant relative group cursor-pointer"
                   >
-                    <img
-                      alt="Dommage transformateur 1"
-                      class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                      data-alt="A high-resolution close-up photo of a large industrial electrical transformer in a substation. The metal casing shows signs of scorch marks and smoke damage. Bright overcast daylight lighting."
-                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbo8urcA2x9_MJPDYoBt9guXmQJzwY1-5DIIy-FvBUVuXXKon9Yv_W3FuVadDMdv_fNcGry-msy-ktm2kyjqI8_FM0piiPJhnqpGHOXE1y1eILp_mIXnJ8BgECxx6c3O_Wllb5b2V7f_rKROrSQAuY7SRhGaBGCqn07Et43Jd4qXOEIS4rnAtLJgRxpJ3btWl2ADQcYZjq18OdaLqeDno9BlG_NDPGCI4tGSRKgwWg3URukN98AfpWUtVgoJUF1FzJALsmuyjfoh6C"
-                    />
+                   <img
+                        alt="Images de l'incident "
+                        class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-150 cursor-zoom-in"
+                        data-alt="..."
+                        src="{{ asset('storage/' . $incident->image) }}"
+                        onclick="this.classList.toggle('scale-150')"
+                      />
+                    <div
+                      class="absolute inset-0  opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"
+                    >
+                      <span
+                        class="material-symbols-outlined text-white"
+                        style="font-variation-settings: &quot;FILL&quot; 1"
+                        >zoom_in</span
+                      >
+                    </div>
+                  </div>
+                
                     <div
                       class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"
                     >
@@ -485,36 +495,7 @@
                       >
                     </div>
                   </div>
-                  <div
-                    class="aspect-video rounded-DEFAULT overflow-hidden border border-outline-variant relative group cursor-pointer"
-                  >
-                    <img
-                      alt="Panneau de contrôle"
-                      class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
-                      data-alt="A digital display panel in an industrial control room showing critical alert warnings in bright red and orange text. High contrast, clinical environment, shallow depth of field."
-                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKCNr8qEHwmI4M8KQX6oJXcntIbHIFoNIm3Zj3SB5S1r2zin82dgUzMXdHoiNHDyYr7w8XsKN4MiwPZYF8MdZ-MT6crXhnBGiBkYh5LjUs_cKW-1rJfyHudJQ-svEkRPVHyl2THdToLuLq5pUcEDtXbvkb1pCHP91kEDeNtPa7I9ht2BQJDJLDzlE1CHW0R3IIGJN9HjKXsEzxxqRn7D6zuu6TfJdbcQKPfYhnzjwZqQ6A0xg4l3qPB64qqAqeknRlesdcK-_yiRJL"
-                    />
-                    <div
-                      class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center"
-                    >
-                      <span
-                        class="material-symbols-outlined text-white"
-                        style="font-variation-settings: &quot;FILL&quot; 1"
-                        >zoom_in</span
-                      >
-                    </div>
-                  </div>
-                  <div
-                    class="aspect-video rounded-DEFAULT bg-surface-container flex flex-col items-center justify-center border border-dashed border-outline-variant cursor-pointer hover:bg-surface-container-high transition-colors"
-                  >
-                    <span
-                      class="material-symbols-outlined text-secondary text-3xl mb-xs"
-                      >add_a_photo</span
-                    >
-                    <span class="text-label-md font-label-md text-secondary"
-                      >Ajouter</span
-                    >
-                  </div>
+                
                 </div>
               </div>
             </div>

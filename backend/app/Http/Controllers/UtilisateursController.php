@@ -2,6 +2,7 @@
 namespace App\Http\Controllers;
 use App\Models\Utilisateurs;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Auth;
 
 use Illuminate\Http\Request;
 
@@ -24,7 +25,7 @@ class UtilisateursController extends Controller
         return back()->with('erreur', 'Cet email n\'existe pas.');
     }
 
-    if ($utilisateur->mot_de_passe != $request->mot_de_passe) {
+    if (!Hash::check($request->mot_de_passe, $utilisateur->mot_de_passe)) {
     return back()->with('erreur', 'Mot de passe incorrect.');
 }
 
@@ -88,6 +89,7 @@ public function store(Request $request)
 public function authentifier(Request $request)
 {
     $utilisateur = Utilisateurs::where('email', $request->email)->first();
+    
 
     if (!$utilisateur) {
         return back()->withErrors([
@@ -102,6 +104,8 @@ public function authentifier(Request $request)
     }
 
        // Création de la session
+    Auth::login($utilisateur);
+    
     session([
         'id_utilisateur' => $utilisateur->id_utilisateur,
         'nom' => $utilisateur->nom,
@@ -115,12 +119,27 @@ public function authentifier(Request $request)
     }
 
     if ($utilisateur->role == 'admin') {
-        return redirect('/tableau-de-bord-admin');
+        return redirect('/tableau-de-bord');
     }
 
     return back()->withErrors([
         'role' => 'Rôle inconnu.'
     ]);
+}
+public function index()
+{
+    $utilisateurs = Utilisateurs::paginate(5);
+
+    return view('gestion_des_utilisateurs', compact('utilisateurs'));
+}
+public function destroy($id)
+{
+    $utilisateur = Utilisateurs::findOrFail($id);
+
+    $utilisateur->delete();
+
+    return redirect('/gestion-des-utilisateurs')
+        ->with('success', 'Utilisateur supprimé avec succès.');
 }
 }
 

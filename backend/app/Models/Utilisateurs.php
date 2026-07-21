@@ -2,14 +2,16 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Model;
+use Illuminate\Foundation\Auth\User as Authenticatable;
 
-class Utilisateurs extends Model
+class Utilisateurs extends Authenticatable
 {
+    protected $primaryKey = 'id_utilisateur';
     public function incidents()
 {
     return $this->hasMany(Incidents::class, 'id_utilisateur');
 }
+protected $table = 'utilisateurs';
 protected $fillable = [
     'nom',
     'prenom',

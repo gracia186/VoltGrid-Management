@@ -6,19 +6,15 @@ use Illuminate\Database\Eloquent\Model;
 
 class Incidents extends Model
 {
-    public function utilisateur()
+protected $primaryKey = 'id_incident';
+public function utilisateur()
         {
             return $this->belongsTo(Utilisateurs::class, 'id_utilisateur');
         }
-    public function categories()
-        {
-            return $this->belongsToMany(
-                Categories::class,
-                'appartenir',
-                'id_incident',
-                'id_categorie'
-            );
-        }
+public function categorie()
+{
+    return $this->belongsTo(Categories::class, 'id_categorie','id_categorie');
+}
   protected $fillable = [
     'titre',
     'categorie',
@@ -28,7 +24,9 @@ class Incidents extends Model
     'image',
     'statut',
     'id_utilisateur',
-    'id_categorie'
+    'id_categorie',
+    'latitude',
+    'longitude',
 ];
 
 }

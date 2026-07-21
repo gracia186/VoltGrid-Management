@@ -1,744 +1,319 @@
-<!doctype html>
+<!DOCTYPE html>
 
-<html class="light" lang="fr">
-  <head>
-    <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <title>Profil Administrateur - GridOps Pro</title>
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
-      rel="stylesheet"
-    />
-    <script id="tailwind-config">
+<html class="light" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GridAlert - Profil Administrateur</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts - Inter -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
         theme: {
           extend: {
-            colors: {
-              "on-error-container": "#93000a",
-              "surface-dim": "#d9d9e2",
-              "surface-bright": "#f9f9ff",
-              "outline-variant": "#c2c6d4",
-              "on-primary": "#ffffff",
-              "on-secondary-fixed-variant": "#3f484f",
-              "on-secondary-fixed": "#141d23",
-              "on-primary-fixed-variant": "#004491",
-              "secondary-fixed": "#dbe4ed",
-              "secondary-fixed-dim": "#bfc8d0",
-              "on-background": "#191c21",
-              "tertiary-fixed-dim": "#ffb694",
-              "on-surface-variant": "#424752",
-              background: "#f9f9ff",
-              tertiary: "#722b00",
-              "surface-container-high": "#e7e8f0",
-              "tertiary-container": "#983c00",
-              "on-tertiary-fixed": "#351000",
-              "on-tertiary-container": "#ffc2a7",
-              "primary-container": "#0056b3",
-              "surface-container-highest": "#e1e2ea",
-              "tertiary-fixed": "#ffdbcc",
-              "surface-tint": "#115cb9",
-              "secondary-container": "#d8e1ea",
-              "error-container": "#ffdad6",
-              "surface-container-low": "#f2f3fc",
-              "on-tertiary": "#ffffff",
-              "on-secondary": "#ffffff",
-              "on-primary-container": "#bbd0ff",
-              "on-primary-fixed": "#001a40",
-              "surface-variant": "#e1e2ea",
-              outline: "#727784",
-              "on-tertiary-fixed-variant": "#7b2f00",
-              "surface-container-lowest": "#ffffff",
-              "on-error": "#ffffff",
-              "on-secondary-container": "#5b646b",
-              secondary: "#575f67",
-              "inverse-on-surface": "#f0f0f9",
-              error: "#ba1a1a",
-              "primary-fixed": "#d7e2ff",
-              "inverse-primary": "#acc7ff",
-              "inverse-surface": "#2e3037",
-              "primary-fixed-dim": "#acc7ff",
-              surface: "#f9f9ff",
-              "on-surface": "#191c21",
-              primary: "#003f87",
-              "surface-container": "#ededf6",
+            "colors": {
+                    "surface-container-highest": "#d3e4fe",
+                    "on-secondary-fixed": "#001a42",
+                    "tertiary-fixed": "#fcdeb5",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-primary": "#bec6e0",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed-dim": "#bec6e0",
+                    "on-primary-fixed-variant": "#3f465c",
+                    "surface-container-high": "#dce9ff",
+                    "tertiary": "#000000",
+                    "surface-bright": "#f8f9ff",
+                    "on-secondary-fixed-variant": "#004395",
+                    "on-error-container": "#93000a",
+                    "secondary": "#0058be",
+                    "surface-dim": "#cbdbf5",
+                    "surface": "#f8f9ff",
+                    "on-tertiary-fixed": "#271901",
+                    "tertiary-fixed-dim": "#dec29a",
+                    "on-surface-variant": "#45464d",
+                    "tertiary-container": "#271901",
+                    "outline": "#76777d",
+                    "error-container": "#ffdad6",
+                    "error": "#ba1a1a",
+                    "surface-container": "#e5eeff",
+                    "surface-tint": "#565e74",
+                    "on-tertiary": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#fefcff",
+                    "surface-container-low": "#eff4ff",
+                    "surface-variant": "#d3e4fe",
+                    "on-surface": "#0b1c30",
+                    "outline-variant": "#c6c6cd",
+                    "on-tertiary-container": "#98805d",
+                    "on-primary-fixed": "#131b2e",
+                    "primary-fixed": "#dae2fd",
+                    "on-background": "#0b1c30",
+                    "on-tertiary-fixed-variant": "#574425",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#213145",
+                    "on-primary-container": "#7c839b",
+                    "primary": "#000000",
+                    "inverse-on-surface": "#eaf1ff",
+                    "secondary-fixed": "#d8e2ff",
+                    "primary-container": "#131b2e",
+                    "background": "#f8f9ff",
+                    "secondary-fixed-dim": "#adc6ff",
+                    "secondary-container": "#2170e4"
             },
-            borderRadius: {
-              DEFAULT: "0.25rem",
-              lg: "0.5rem",
-              xl: "0.75rem",
-              full: "9999px",
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
             },
-            spacing: {
-              sm: "8px",
-              xs: "4px",
-              base: "8px",
-              "margin-desktop": "32px",
-              lg: "24px",
-              xl: "32px",
-              gutter: "24px",
-              "margin-mobile": "16px",
-              md: "16px",
+            "spacing": {
+                    "container-max": "1440px",
+                    "2xl": "48px",
+                    "md": "16px",
+                    "base": "4px",
+                    "xs": "4px",
+                    "xl": "32px",
+                    "lg": "24px",
+                    "sm": "8px",
+                    "gutter": "24px"
             },
-            fontFamily: {
-              "code-sm": ["monospace"],
-              "headline-lg-mobile": ["Inter"],
-              "headline-md": ["Inter"],
-              "headline-lg": ["Inter"],
-              "headline-sm": ["Inter"],
-              "label-md": ["Inter"],
-              "display-lg": ["Inter"],
-              "body-md": ["Inter"],
-              "body-lg": ["Inter"],
-              "body-sm": ["Inter"],
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "body-sm": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "title-sm": ["Inter"],
+                    "display-lg": ["Inter"],
+                    "label-caps": ["Inter"]
             },
-            fontSize: {
-              "code-sm": ["13px", { lineHeight: "18px", fontWeight: "400" }],
-              "headline-lg-mobile": [
-                "24px",
-                { lineHeight: "32px", fontWeight: "600" },
-              ],
-              "headline-md": [
-                "24px",
-                { lineHeight: "32px", fontWeight: "600" },
-              ],
-              "headline-lg": [
-                "32px",
-                {
-                  lineHeight: "40px",
-                  letterSpacing: "-0.01em",
-                  fontWeight: "600",
-                },
-              ],
-              "headline-sm": [
-                "20px",
-                { lineHeight: "28px", fontWeight: "600" },
-              ],
-              "label-md": [
-                "12px",
-                {
-                  lineHeight: "16px",
-                  letterSpacing: "0.05em",
-                  fontWeight: "600",
-                },
-              ],
-              "display-lg": [
-                "48px",
-                {
-                  lineHeight: "60px",
-                  letterSpacing: "-0.02em",
-                  fontWeight: "700",
-                },
-              ],
-              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
-              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
-              "body-sm": ["14px", { lineHeight: "20px", fontWeight: "400" }],
-            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "title-sm": ["18px", {"lineHeight": "24px", "fontWeight": "600"}],
+                    "display-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
           },
         },
-      };
+      }
     </script>
-    <style>
-      .glass-panel {
-        background: rgba(255, 255, 255, 0.85);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-        border: 1px solid rgba(222, 226, 230, 0.6);
-        box-shadow:
-          0 4px 6px -1px rgba(0, 0, 0, 0.05),
-          0 2px 4px -1px rgba(0, 0, 0, 0.03);
-      }
-      .input-glow:focus {
-        outline: none;
-        border-color: transparent;
-        box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.25);
-      }
-      .material-symbols-outlined {
-        font-variation-settings:
-          "FILL" 0,
-          "wght" 400,
-          "GRAD" 0,
-          "opsz" 24;
-      }
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav-indicator {
+            width: 4px;
+            height: 100%;
+            background-color: #0058be;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
     </style>
-  </head>
-  <body
-    class="bg-background text-on-background font-body-md min-h-screen flex flex-col md:flex-row antialiased"
+</head>
+<body class="bg-background text-on-surface">
+<!-- Sidebar Wrapper -->
+<nav class="fixed left-0 top-0 h-full w-64 bg-surface border-r border-outline-variant shadow-sm z-50 flex flex-col py-6">
+<!-- Logo & Header -->
+<div class="px-6 mb-8">
+<h1 class="font-headline-md text-headline-md font-bold text-on-surface">GridAlert</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant opacity-70">Incident Management</p>
+</div>
+<!-- Navigation Links -->
+<div class="flex-1 space-y-1">
+<!-- Tableau de bord -->
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="/tableau-de-bord">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-md text-body-md">Tableau de bord</span>
+</a>
+<!-- Catégories -->
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="/gestion-des-categories">
+<span class="material-symbols-outlined">category</span>
+<span class="font-body-md text-body-md">Catégories</span>
+</a>
+<!-- Agents -->
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="/gestion-des-agents">
+<span class="material-symbols-outlined">engineering</span>
+<span class="font-body-md text-body-md">Agents</span>
+</a>
+<!-- Utilisateurs -->
+<a class="flex items-center gap-3 px-6 py-3 text-on-surface-variant hover:bg-surface-container-low transition-colors duration-200" href="/gestion-des-utilisateurs">
+<span class="material-symbols-outlined">group</span>
+<span class="font-body-md text-body-md">Utilisateurs</span>
+</a>
+<!-- Profil (ACTIVE) -->
+<a class="relative flex items-center gap-3 px-6 py-3 text-secondary font-bold bg-surface-container-highest transition-colors duration-200" href="#">
+<div class="active-nav-indicator"></div>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="font-body-md text-body-md">Profil</span>
+</a>
+</div>
+<!-- Logout Bottom -->
+<div class="pt-6 border-t border-outline-variant">
+<a class="flex items-center gap-3 px-6 py-3 text-error hover:bg-error-container transition-colors duration-200" href="#">
+<form action="{{ route('deconnexion') }}" method="POST">
+@csrf
+  <button 
+      type="submit"
+      class="w-full flex items-center gap-md px-md py-sm rounded-lg text-secondary font-body-md hover:bg-surface-container-high transition-colors"
   >
-    <!-- SideNavBar (Desktop) -->
-    <nav
-      class="hidden md:flex flex-col py-lg px-md gap-sm bg-surface-container-lowest dark:bg-surface-container-low h-screen w-64 flex-shrink-0 border-r border-outline-variant dark:border-outline"
-    >
-      <div class="mb-xl px-sm">
-        <h1
-          class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed"
-        >
-          GridOps Pro
-        </h1>
-        <p class="font-label-md text-label-md text-on-surface-variant">
-          Enterprise Utility Manager
-        </p>
-      </div>
-      <div class="flex-1 flex flex-col gap-xs overflow-y-auto">
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
-        >
-          <span class="material-symbols-outlined" data-icon="dashboard"
-            >dashboard</span
-          >
-          <span>Dashboard</span>
-        </a>
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
-        >
-          <span class="material-symbols-outlined" data-icon="warning"
-            >warning</span
-          >
-          <span>Incidents</span>
-        </a>
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
-        >
-          <span class="material-symbols-outlined" data-icon="category"
-            >category</span
-          >
-          <span>Categories</span>
-        </a>
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
-        >
-          <span class="material-symbols-outlined" data-icon="engineering"
-            >engineering</span
-          >
-          <span>Technical Agents</span>
-        </a>
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
-        >
-          <span class="material-symbols-outlined" data-icon="group">group</span>
-          <span>Users</span>
-        </a>
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
-        >
-          <span class="material-symbols-outlined" data-icon="assessment"
-            >assessment</span
-          >
-          <span>Reports</span>
-        </a>
-        <!-- Active State -->
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-primary font-bold border-r-4 border-primary bg-secondary-container/30 group"
-          href="#"
-          style="transform: scale(0.98); transition: transform 150ms"
-        >
-          <span
-            class="material-symbols-outlined"
-            data-icon="account_circle"
-            style="font-variation-settings: &quot;FILL&quot; 1"
-            >account_circle</span
-          >
-          <span>Profile</span>
-        </a>
-      </div>
-      <div class="mt-auto pt-lg">
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="#"
-        >
-          <span class="material-symbols-outlined" data-icon="logout"
-            >logout</span
-          >
-          <span>Logout</span>
-        </a>
-      </div>
-    </nav>
-    <!-- Main Content Canvas -->
-    <div
-      class="flex-1 flex flex-col min-h-screen max-w-[1600px] mx-auto w-full"
-    >
-      <!-- TopNavBar (Mobile & Desktop Header Area) -->
-      <header
-        class="flex justify-between items-center px-margin-desktop w-full sticky top-0 z-50 bg-surface-container-lowest dark:bg-surface-container-low h-16 border-b border-outline-variant dark:border-outline shadow-sm dark:shadow-none"
-      >
-        <div class="flex items-center gap-md md:hidden">
-          <span class="material-symbols-outlined text-primary cursor-pointer"
-            >menu</span
-          >
-          <span
-            class="font-headline-sm text-headline-sm font-extrabold text-primary dark:text-primary-fixed"
-            >GridOps Pro</span
-          >
-        </div>
-        <div class="hidden md:flex items-center flex-1">
-          <!-- Search could go here -->
-        </div>
-        <div class="flex items-center gap-sm">
-          <button
-            class="hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-full p-2 text-on-surface-variant transition-opacity hover:opacity-80"
-          >
-            <span class="material-symbols-outlined" data-icon="notifications"
-              >notifications</span
-            >
-          </button>
-          <button
-            class="hover:bg-surface-container-high dark:hover:bg-surface-container-highest rounded-full p-2 text-on-surface-variant transition-opacity hover:opacity-80"
-          >
-            <span class="material-symbols-outlined" data-icon="settings"
-              >settings</span
-            >
-          </button>
-          <div
-            class="w-8 h-8 rounded-full overflow-hidden ml-sm border border-outline-variant"
-          >
-            <img
-              alt="User Administrator Avatar"
-              class="w-full h-full object-cover"
-              data-alt="A professional corporate headshot of a system administrator in a clean, modern white-light office setting. The lighting is soft and high-key, conveying a sense of reliability and technical expertise suitable for an enterprise utility management platform. The color palette features neutral tones with subtle blue accents."
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhIRWjo_Z0D0Hv0qX01NluBvba9ICkbBNjRYnSNFCAC12Wp4WL3yBc-FQFRMFXE9F05edLVNixVlSX_OHORtSs_GoumItDyvBCju3wDsPlttSEQv2-QUVh3IbAkBWHOE9cVFjZRwiJyCGwccjfZI-hOf5zV0f8bYKx5CZmi4z86Z7ZQYQUWVTZjPTSp6TT36B17yxGh6kZ9KPH5WGndN2k3BRNDLjzD37jKDtq-X_fJDIQxLledCKf8zZKHuEGInYAiGObhAjMCRLu"
-            />
-          </div>
-        </div>
-      </header>
-      <!-- Profile Content -->
-      <main
-        class="flex-1 p-margin-mobile md:p-margin-desktop overflow-y-auto bg-surface"
-      >
-        <!-- Page Header -->
-        <div class="mb-lg">
-          <h2
-            class="font-headline-lg text-headline-lg md:font-display-lg md:text-display-lg text-on-background mb-xs"
-          >
-            Profil Administrateur
-          </h2>
-          <p class="font-body-md text-body-md text-on-surface-variant">
-            Gérez vos informations personnelles et les paramètres de sécurité de
-            votre compte.
-          </p>
-        </div>
-        <!-- Bento Grid Layout -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-lg">
-          <!-- Left Column (Avatar & Quick Info) -->
-          <div class="lg:col-span-4 flex flex-col gap-lg">
-            <!-- User Identity Card -->
-            <div
-              class="glass-panel rounded-xl p-lg flex flex-col items-center text-center"
-            >
-              <div class="relative mb-md">
-                <div
-                  class="w-32 h-32 rounded-full overflow-hidden border-4 border-surface-container-lowest shadow-sm"
-                >
-                  <img
-                    alt="Admin Profile Picture"
-                    class="w-full h-full object-cover"
-                    data-alt="A close-up, high-quality profile portrait of an enterprise IT administrator. The aesthetic is clean, corporate, and modern, illuminated by bright, cool-toned white light that matches a modern UI interface. Subtle hints of 'primary blue' (#003f87) are visible in the crisp background blur, emphasizing professional authority."
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCs4K9qmGLeCdgIcOyd5d24CTIo9NsMg00S8sJbpsiVbyfPAfgfpr6UT9LeWQkJM9WIxqnZZ_tBjhURVfwmUQ-jXNv70nh21M1F6qdUdDHxQZt7B1vZYYZyjJ7mNBOlQUuyuTPYbrOZBkNFRsq3WLSjnheVdJR-y6cnFipdyA4PZYSIifFPMmAq2VgoDmv2NKx4QnEPmtaHn8jpERwK7sMVMVUe84FjUuYz6tS-1uxRhqNFPpRrpRjTpybcvijOU7zJj61vLLkxBE0"
-                  />
-                </div>
-                <button
-                  class="absolute bottom-0 right-0 bg-primary-container text-on-primary rounded-full p-2 shadow-sm hover:bg-primary transition-colors"
-                >
-                  <span
-                    class="material-symbols-outlined text-sm"
-                    data-icon="photo_camera"
-                    >photo_camera</span
-                  >
-                </button>
-              </div>
-              <h3
-                class="font-headline-md text-headline-md text-on-background mb-xs"
-              >
-                Jean Dupont
-              </h3>
-              <div
-                class="inline-flex items-center gap-xs px-sm py-xs bg-surface-container-high rounded-full mb-md"
-              >
-                <span
-                  class="material-symbols-outlined text-[16px] text-primary"
-                  data-icon="admin_panel_settings"
-                  >admin_panel_settings</span
-                >
-                <span
-                  class="font-label-md text-label-md text-on-surface-variant"
-                  >Super Administrateur</span
-                >
-              </div>
-              <div
-                class="w-full border-t border-outline-variant/50 pt-md mt-sm flex flex-col gap-sm text-left"
-              >
-                <div class="flex items-center gap-sm text-on-surface-variant">
-                  <span
-                    class="material-symbols-outlined text-[20px]"
-                    data-icon="mail"
-                    >mail</span
-                  >
-                  <span class="font-body-sm text-body-sm"
-                    >jean.dupont@gridops.pro</span
-                  >
-                </div>
-                <div class="flex items-center gap-sm text-on-surface-variant">
-                  <span
-                    class="material-symbols-outlined text-[20px]"
-                    data-icon="location_on"
-                    >location_on</span
-                  >
-                  <span class="font-body-sm text-body-sm">Paris, France</span>
-                </div>
-                <div class="flex items-center gap-sm text-on-surface-variant">
-                  <span
-                    class="material-symbols-outlined text-[20px]"
-                    data-icon="domain"
-                    >domain</span
-                  >
-                  <span class="font-body-sm text-body-sm"
-                    >Département IT Central</span
-                  >
-                </div>
-              </div>
-            </div>
-            <!-- System Status Card -->
-            <div
-              class="bg-surface-container-lowest rounded-xl p-lg border border-outline-variant/50 shadow-sm"
-            >
-              <h4
-                class="font-headline-sm text-headline-sm text-on-background mb-md flex items-center gap-sm"
-              >
-                <span
-                  class="material-symbols-outlined text-secondary"
-                  data-icon="speed"
-                  >speed</span
-                >
-                Statut du Système
-              </h4>
-              <div class="flex flex-col gap-sm">
-                <div
-                  class="flex justify-between items-center p-sm bg-surface-container-low rounded-lg"
-                >
-                  <span
-                    class="font-body-sm text-body-sm text-on-surface-variant"
-                    >Dernière connexion</span
-                  >
-                  <span class="font-code-sm text-code-sm text-on-background"
-                    >Aujourd'hui, 08:45</span
-                  >
-                </div>
-                <div
-                  class="flex justify-between items-center p-sm bg-surface-container-low rounded-lg"
-                >
-                  <span
-                    class="font-body-sm text-body-sm text-on-surface-variant"
-                    >Niveau d'accès</span
-                  >
-                  <span
-                    class="font-label-md text-label-md text-primary bg-primary-container/10 px-2 py-1 rounded"
-                    >Niveau 5 (Global)</span
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
-          <!-- Right Column (Forms & Settings) -->
-          <div class="lg:col-span-8 flex flex-col gap-lg">
-            <!-- Edit Profile Form -->
-            <div
-              class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 shadow-sm overflow-hidden"
-            >
-              <div
-                class="p-lg border-b border-outline-variant/50 flex justify-between items-center"
-              >
-                <h3
-                  class="font-headline-sm text-headline-sm text-on-background"
-                >
-                  Informations personnelles
-                </h3>
-                <button
-                  class="text-primary font-label-md text-label-md hover:underline flex items-center gap-xs"
-                >
-                  <span
-                    class="material-symbols-outlined text-[18px]"
-                    data-icon="edit"
-                    >edit</span
-                  >
-                  Modifier le profil
-                </button>
-              </div>
-              <div class="p-lg">
-                <form class="grid grid-cols-1 md:grid-cols-2 gap-md">
-                  <div class="flex flex-col gap-xs">
-                    <label
-                      class="font-label-md text-label-md text-on-surface-variant"
-                      for="firstName"
-                      >Prénom</label
-                    >
-                    <input
-                      class="font-body-md text-body-md bg-surface-container-lowest border border-outline rounded-lg px-sm py-2 text-on-background input-glow transition-shadow"
-                      disabled=""
-                      id="firstName"
-                      type="text"
-                      value="Jean"
-                    />
-                  </div>
-                  <div class="flex flex-col gap-xs">
-                    <label
-                      class="font-label-md text-label-md text-on-surface-variant"
-                      for="lastName"
-                      >Nom</label
-                    >
-                    <input
-                      class="font-body-md text-body-md bg-surface-container-lowest border border-outline rounded-lg px-sm py-2 text-on-background input-glow transition-shadow"
-                      disabled=""
-                      id="lastName"
-                      type="text"
-                      value="Dupont"
-                    />
-                  </div>
-                  <div class="flex flex-col gap-xs md:col-span-2">
-                    <label
-                      class="font-label-md text-label-md text-on-surface-variant"
-                      for="email"
-                      >Adresse Email Professionnelle</label
-                    >
-                    <div class="relative">
-                      <span
-                        class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]"
-                        data-icon="mail"
-                        >mail</span
-                      >
-                      <input
-                        class="font-body-md text-body-md bg-surface-container-lowest border border-outline rounded-lg pl-xl pr-sm py-2 w-full text-on-background input-glow transition-shadow"
-                        disabled=""
-                        id="email"
-                        type="email"
-                        value="jean.dupont@gridops.pro"
-                      />
-                    </div>
-                  </div>
-                  <div class="flex flex-col gap-xs md:col-span-2">
-                    <label
-                      class="font-label-md text-label-md text-on-surface-variant"
-                      for="phone"
-                      >Numéro d'Urgence (Astreinte)</label
-                    >
-                    <div class="relative">
-                      <span
-                        class="material-symbols-outlined absolute left-sm top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]"
-                        data-icon="phone"
-                        >phone</span
-                      >
-                      <input
-                        class="font-body-md text-body-md bg-surface-container-lowest border border-outline rounded-lg pl-xl pr-sm py-2 w-full text-on-background input-glow transition-shadow"
-                        disabled=""
-                        id="phone"
-                        type="tel"
-                        value="+33 6 12 34 56 78"
-                      />
-                    </div>
-                  </div>
-                </form>
-                <div
-                  class="mt-lg flex justify-end hidden"
-                  id="saveProfileActions"
-                >
-                  <button
-                    class="px-lg py-2 rounded-lg font-label-md text-label-md text-secondary border border-outline hover:bg-surface-container-high transition-colors mr-sm"
-                  >
-                    Annuler
-                  </button>
-                  <button
-                    class="px-lg py-2 rounded-lg font-label-md text-label-md bg-primary-container text-on-primary hover:bg-primary transition-colors"
-                  >
-                    Enregistrer
-                  </button>
-                </div>
-              </div>
-            </div>
-            <!-- Security Settings Bento Box -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
-              <!-- Password Section -->
-              <div
-                class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 shadow-sm p-lg flex flex-col"
-              >
-                <div class="flex items-center gap-sm mb-md">
-                  <span
-                    class="material-symbols-outlined text-primary"
-                    data-icon="lock"
-                    >lock</span
-                  >
-                  <h3
-                    class="font-headline-sm text-headline-sm text-on-background"
-                  >
-                    Sécurité
-                  </h3>
-                </div>
-                <p
-                  class="font-body-sm text-body-sm text-on-surface-variant mb-md"
-                >
-                  Dernière modification du mot de passe il y a 45 jours.
-                  Renouvellement requis dans 45 jours.
-                </p>
-                <button
-                  class="mt-auto w-full px-lg py-2 rounded-lg font-label-md text-label-md border border-outline text-on-background hover:bg-surface-container-high transition-colors flex justify-center items-center gap-sm"
-                >
-                  <span
-                    class="material-symbols-outlined text-[18px]"
-                    data-icon="key"
-                    >key</span
-                  >
-                  Modifier le mot de passe
-                </button>
-              </div>
-              <!-- 2FA Section -->
-              <div
-                class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 shadow-sm p-lg flex flex-col"
-              >
-                <div class="flex items-center gap-sm mb-md">
-                  <span
-                    class="material-symbols-outlined text-primary"
-                    data-icon="verified_user"
-                    >verified_user</span
-                  >
-                  <h3
-                    class="font-headline-sm text-headline-sm text-on-background"
-                  >
-                    Authentification 2FA
-                  </h3>
-                </div>
-                <div
-                  class="flex items-center justify-between bg-surface-container-low p-sm rounded-lg mb-md"
-                >
-                  <div class="flex flex-col">
-                    <span class="font-label-md text-label-md text-on-background"
-                      >Application Authenticator</span
-                    >
-                    <span
-                      class="font-body-sm text-body-sm text-on-surface-variant"
-                      >Activé (Recommandé)</span
-                    >
-                  </div>
-                  <!-- Toggle Switch Visual -->
-                  <div
-                    class="w-10 h-6 bg-primary-container rounded-full relative cursor-pointer"
-                  >
-                    <div
-                      class="w-4 h-4 bg-on-primary rounded-full absolute right-1 top-1 shadow-sm"
-                    ></div>
-                  </div>
-                </div>
-                <button
-                  class="mt-auto w-full px-lg py-2 rounded-lg font-label-md text-label-md text-primary bg-primary/5 hover:bg-primary/10 transition-colors"
-                >
-                  Gérer les méthodes 2FA
-                </button>
-              </div>
-            </div>
-            <!-- Login History List -->
-            <div
-              class="bg-surface-container-lowest rounded-xl border border-outline-variant/50 shadow-sm overflow-hidden"
-            >
-              <div class="p-lg border-b border-outline-variant/50">
-                <h3
-                  class="font-headline-sm text-headline-sm text-on-background"
-                >
-                  Historique de connexion
-                </h3>
-              </div>
-              <div class="flex flex-col">
-                <!-- Row 1 -->
-                <div
-                  class="flex items-center justify-between p-md border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors"
-                >
-                  <div class="flex items-center gap-md">
-                    <div
-                      class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant"
-                    >
-                      <span
-                        class="material-symbols-outlined"
-                        data-icon="computer"
-                        >computer</span
-                      >
-                    </div>
-                    <div class="flex flex-col">
-                      <span
-                        class="font-label-md text-label-md text-on-background"
-                        >MacBook Pro - Chrome</span
-                      >
-                      <span
-                        class="font-body-sm text-body-sm text-on-surface-variant"
-                        >IP: 192.168.1.45 • Paris, FR</span
-                      >
-                    </div>
-                  </div>
-                  <div class="flex flex-col items-end">
-                    <span
-                      class="font-label-md text-label-md text-primary flex items-center gap-xs"
-                    >
-                      <span
-                        class="w-2 h-2 rounded-full bg-primary inline-block"
-                      ></span>
-                      Actif
-                    </span>
-                    <span
-                      class="font-body-sm text-body-sm text-on-surface-variant"
-                      >Aujourd'hui, 08:45</span
-                    >
-                  </div>
-                </div>
-                <!-- Row 2 -->
-                <div
-                  class="flex items-center justify-between p-md border-b border-outline-variant/30 hover:bg-surface-container-low transition-colors"
-                >
-                  <div class="flex items-center gap-md">
-                    <div
-                      class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center text-on-surface-variant"
-                    >
-                      <span
-                        class="material-symbols-outlined"
-                        data-icon="smartphone"
-                        >smartphone</span
-                      >
-                    </div>
-                    <div class="flex flex-col">
-                      <span
-                        class="font-label-md text-label-md text-on-background"
-                        >iPhone 14 Pro - Safari</span
-                      >
-                      <span
-                        class="font-body-sm text-body-sm text-on-surface-variant"
-                        >IP: 10.0.0.12 • Lyon, FR</span
-                      >
-                    </div>
-                  </div>
-                  <div class="flex flex-col items-end">
-                    <span
-                      class="font-label-md text-label-md text-on-surface-variant"
-                      >Déconnecté</span
-                    >
-                    <span
-                      class="font-body-sm text-body-sm text-on-surface-variant"
-                      >Hier, 19:20</span
-                    >
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </main>
-    </div>
-  </body>
-</html>
+      <span class="material-symbols-outlined">logout</span>
+      <span>Déconnexion</span>
+  </button>
+</a>
+</form>
+</a>
+</div>
+</nav>
+<!-- Top AppBar (Simulated Context) -->
+<header class="fixed top-0 right-0 left-64 h-16 bg-surface/80 backdrop-blur-md border-b border-outline-variant z-40 flex items-center justify-between px-gutter">
+<div class="flex items-center">
+<span class="text-on-surface-variant font-body-sm">Admin / Paramètres</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant hover:text-secondary p-2 transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="text-on-surface-variant hover:text-secondary p-2 transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="ml-64 mt-16 p-xl min-h-[calc(100vh-64px)] flex flex-col items-center">
+    @if(session('success'))
+<div id="success-message"
+     class="bg-green-100 text-green-700 p-4 rounded-lg mb-4">
+    {{ session('success') }}
+</div>
+
+<script>
+    setTimeout(() => {
+        const message = document.getElementById('success-message');
+
+        if(message){
+            message.style.transition = "opacity 0.5s ease";
+            message.style.opacity = "0";
+
+            setTimeout(() => {
+                message.remove();
+            }, 500);
+        }
+    }, 3000);
+</script>
+@endif
+<!-- Header Section -->
+<div class="w-full max-w-4xl mb-lg">
+<h2 class="font-display-lg text-display-lg text-on-surface">Profil Administrateur</h2>
+<div class="h-1 w-16 bg-secondary mt-base rounded-full"></div>
+</div>
+<!-- Central Profile Card -->
+<section class="w-full max-w-4xl bg-surface-container-lowest border border-outline-variant rounded-xl shadow-[0_2px_4px_rgba(0,0,0,0.04)] overflow-hidden">
+<!-- Card Header Pattern -->
+<div class="h-32 bg-secondary flex items-end px-xl pb-base overflow-hidden relative">
+<!-- Abstract visual texture -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ffffff 1px, transparent 1px); background-size: 20px 20px;"></div>
+<div class="bg-surface-container-lowest rounded-full p-1 translate-y-12 shadow-sm">
+<img class="w-24 h-24 rounded-full object-cover border-2 border-surface" data-alt="A professional headshot of a middle-aged male administrator with a calm and confident expression. He is wearing a modern charcoal suit and glasses. The lighting is soft and corporate, with a clean, high-key office background in shades of light blue and slate gray, reflecting a professional and high-reliability atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnvZcsQCqUbPij7myJ6AElPodbRV_isDL-8v_ExRXqfweieys_-EBMzYzT6696h45JFMFrQRmzbKUwMECOcd6VDjfSL4YfEC7wJkXn3XA391QwKG8ae217w2qGkGorxJp2kmZKLhuHK9mik0X9OskBq6UZv-8h59TK0NqHOZgXokglm6SRVZq6bVl21hcYyW9EncPO161zrn9XzKpDB7tmrmKrbbXW8tjHRJLTa_BKPZTGcj0marWH_rc4LtjsZnsL-cif4-d_VfI"/>
+</div>
+</div>
+<!-- Profile Info Content -->
+<div class="px-xl pt-16 pb-xl">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-xl">
+<!-- Identity Section -->
+<div class="space-y-6">
+<div>
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-base block">Rôle de l'utilisateur</label>
+<span class="inline-flex items-center px-3 py-1 bg-secondary-fixed text-on-secondary-fixed font-body-sm font-semibold rounded-lg">
+<span class="material-symbols-outlined text-[18px] mr-2" style="font-variation-settings: 'FILL' 1;">shield_person</span>
+                                Administrateur
+                            </span>
+</div>
+<div class="grid grid-cols-2 gap-gutter">
+<div>
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-base block">Prénom</label>
+<p class="font-body-md text-body-md text-on-surface font-semibold">{{ $admin->prenom }}</p>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-base block">Nom</label>
+<p class="font-body-md text-body-md text-on-surface font-semibold">{{ $admin->nom }}</p>
+</div>
+</div>
+<div>
+<label class="font-label-caps text-label-caps text-on-surface-variant uppercase mb-base block">Adresse Email</label>
+<div class="flex items-center gap-2 text-on-surface">
+<span class="material-symbols-outlined text-on-surface-variant">mail</span>
+<p class="font-body-md text-body-md font-semibold">{{ $admin->email }}</p>
+</div>
+</div>
+</div>
+<!-- Security & Actions Section -->
+<div class="bg-surface-container-low rounded-lg p-lg border border-outline-variant/30 flex flex-col justify-center gap-md">
+<h3 class="font-title-sm text-title-sm text-on-surface mb-sm">Actions de gestion</h3>
+<!-- Primary Action -->
+ <a  href="{{ route('admin.edit') }}">
+    <button class="flex items-center justify-center gap-2 w-full bg-secondary text-on-secondary px-lg py-3 rounded-lg font-body-md font-semibold hover:bg-secondary-container transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">edit</span> <span>Modifier le profil</span>
+                           
+                        </button>
+ </a>
+
+<!-- Secondary Action -->
+<button class="flex items-center justify-center gap-2 w-full bg-surface-container-lowest border border-outline text-on-surface px-lg py-3 rounded-lg font-body-md font-semibold hover:bg-surface-variant transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined">lock_reset</span>
+                            Changer le mot de passe
+                        </button>
+<div class="mt-base">
+<p class="font-body-sm text-body-sm text-on-surface-variant text-center opacity-60">
+                               Dernière modification le 
+{{ $admin->updated_at->format('d/m/Y à H:i') }}
+                            </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer Note -->
+<div class="mt-xl text-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant italic">
+                GridAlert Incident Management System v2.4.0 — Accès Sécurisé
+            </p>
+</div>
+</main>
+<script>
+        // Simple micro-interaction for buttons
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                ripple.classList.add('ripple');
+                this.appendChild(ripple);
+                setTimeout(() => ripple.remove(), 600);
+            });
+        });
+
+        // Inject some subtle hover effects for navigation
+        const navLinks = document.querySelectorAll('nav a');
+        navLinks.forEach(link => {
+            link.addEventListener('mouseenter', () => {
+                if(!link.classList.contains('text-secondary')) {
+                    link.style.paddingLeft = '1.75rem';
+                }
+            });
+            link.addEventListener('mouseleave', () => {
+                if(!link.classList.contains('text-secondary')) {
+                    link.style.paddingLeft = '1.5rem';
+                }
+            });
+        });
+    </script>
+</body></html>

@@ -177,16 +177,23 @@
         font-weight: bold;
     }
 </style>
+   @if(session('success'))
+    <div id="success-message" class="mb-4 px-4 py-3 bg-green-100 text-green-700 rounded-lg">
+        {{ session('success') }}
+    </div>
+
+    <script>
+        setTimeout(() => {
+            document.getElementById('success-message').style.display = 'none';
+        }, 3000);
+    </script>
+@endif
   </head>
   
   <body
     class="bg-background text-on-surface h-screen w-full flex overflow-hidden font-body-md"
   >
-@if(session('success'))
-    <div id="success-message">
-        {{ session('success') }}
-    </div>
-@endif
+
     <!-- SideNavBar (Shared Component) -->
     <nav
       class="bg-surface-container-lowest border-r border-outline-variant h-screen w-64 flex-shrink-0 flex-col py-lg px-md gap-sm hidden md:flex"
@@ -203,7 +210,7 @@
             <h1
               class="font-headline-sm text-headline-sm font-bold text-primary"
             >
-              GridOps Pro
+              GridAlert
             </h1>
           </div>
         </div>
@@ -267,7 +274,7 @@
           <div
             class="md:hidden font-headline-sm text-headline-sm font-extrabold text-primary"
           >
-            GridOps Pro
+            GridAlert
           </div>
           <!-- Search Bar (on_left) -->
           <div class="hidden md:flex relative items-center">
@@ -508,7 +515,7 @@
                     >
                     <span
                       class="font-headline-md text-headline-md font-bold text-on-surface"
-                      >14</span
+                      >{{ $declarationsTotales }}</span
                     >
                   </div>
                   <div
@@ -520,7 +527,7 @@
                     >
                     <span
                       class="font-headline-md text-headline-md font-bold text-on-surface"
-                      >2</span
+                      >{{ $resolusCeMois }}</span
                     >
                   </div>
                   <div class="flex justify-between items-center py-sm">
