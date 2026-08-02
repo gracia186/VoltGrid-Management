@@ -11,7 +11,7 @@
       rel="stylesheet"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap"
       rel="stylesheet"
     />
     <link
@@ -23,55 +23,38 @@
         darkMode: "class",
         theme: {
           extend: {
-            colors: {
-              "on-error-container": "#93000a",
-              "surface-dim": "#d9d9e2",
-              "surface-bright": "#f9f9ff",
-              "outline-variant": "#c2c6d4",
-              "on-primary": "#ffffff",
-              "on-secondary-fixed-variant": "#3f484f",
-              "on-secondary-fixed": "#141d23",
-              "on-primary-fixed-variant": "#004491",
-              "secondary-fixed": "#dbe4ed",
-              "secondary-fixed-dim": "#bfc8d0",
-              "on-background": "#191c21",
-              "tertiary-fixed-dim": "#ffb694",
-              "on-surface-variant": "#424752",
-              background: "#f9f9ff",
-              tertiary: "#722b00",
-              "surface-container-high": "#e7e8f0",
-              "tertiary-container": "#983c00",
-              "on-tertiary-fixed": "#351000",
-              "on-tertiary-container": "#ffc2a7",
-              "primary-container": "#0056b3",
-              "surface-container-highest": "#e1e2ea",
-              "tertiary-fixed": "#ffdbcc",
-              "surface-tint": "#115cb9",
-              "secondary-container": "#d8e1ea",
-              "error-container": "#ffdad6",
-              "surface-container-low": "#f2f3fc",
-              "on-tertiary": "#ffffff",
-              "on-secondary": "#ffffff",
-              "on-primary-container": "#bbd0ff",
-              "on-primary-fixed": "#001a40",
-              "surface-variant": "#e1e2ea",
-              outline: "#727784",
-              "on-tertiary-fixed-variant": "#7b2f00",
-              "surface-container-lowest": "#ffffff",
-              "on-error": "#ffffff",
-              "on-secondary-container": "#5b646b",
-              secondary: "#575f67",
-              "inverse-on-surface": "#f0f0f9",
-              error: "#ba1a1a",
-              "primary-fixed": "#d7e2ff",
-              "inverse-primary": "#acc7ff",
-              "inverse-surface": "#2e3037",
-              "primary-fixed-dim": "#acc7ff",
-              surface: "#f9f9ff",
-              "on-surface": "#191c21",
-              primary: "#003f87",
-              "surface-container": "#ededf6",
-            },
+            "colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#f9a825",
+    "secondary-container": "#f9a825",
+    "on-secondary": "#000000",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#000000",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
             borderRadius: {
               DEFAULT: "0.25rem",
               lg: "0.5rem",
@@ -91,15 +74,15 @@
             },
             fontFamily: {
               "code-sm": ["monospace"],
-              "headline-lg-mobile": ["Inter"],
-              "headline-md": ["Inter"],
-              "headline-lg": ["Inter"],
-              "headline-sm": ["Inter"],
-              "label-md": ["Inter"],
-              "display-lg": ["Inter"],
-              "body-md": ["Inter"],
-              "body-lg": ["Inter"],
-              "body-sm": ["Inter"],
+              "headline-lg-mobile": ["Poppins"],
+              "headline-md": ["Poppins"],
+              "headline-lg": ["Poppins"],
+              "headline-sm": ["Poppins"],
+              "label-md": ["Poppins"],
+              "display-lg": ["Poppins"],
+              "body-md": ["Poppins"],
+              "body-lg": ["Poppins"],
+              "body-sm": ["Poppins"],
             },
             fontSize: {
               "code-sm": ["13px", { lineHeight: "18px", fontWeight: "400" }],

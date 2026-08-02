@@ -9,7 +9,7 @@
 <!-- Material Symbols -->
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <!-- Google Fonts - Inter -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <!-- Theme Configuration -->
 <script id="tailwind-config">
@@ -18,54 +18,37 @@
         theme: {
           extend: {
             "colors": {
-                    "surface-container-highest": "#d3e4fe",
-                    "on-secondary-fixed": "#001a42",
-                    "tertiary-fixed": "#fcdeb5",
-                    "surface-container-lowest": "#ffffff",
-                    "inverse-primary": "#bec6e0",
-                    "on-secondary": "#ffffff",
-                    "primary-fixed-dim": "#bec6e0",
-                    "on-primary-fixed-variant": "#3f465c",
-                    "surface-container-high": "#dce9ff",
-                    "tertiary": "#000000",
-                    "surface-bright": "#f8f9ff",
-                    "on-secondary-fixed-variant": "#004395",
-                    "on-error-container": "#93000a",
-                    "secondary": "#0058be",
-                    "surface-dim": "#cbdbf5",
-                    "surface": "#f8f9ff",
-                    "on-tertiary-fixed": "#271901",
-                    "tertiary-fixed-dim": "#dec29a",
-                    "on-surface-variant": "#45464d",
-                    "tertiary-container": "#271901",
-                    "outline": "#76777d",
-                    "error-container": "#ffdad6",
-                    "error": "#ba1a1a",
-                    "surface-container": "#e5eeff",
-                    "surface-tint": "#565e74",
-                    "on-tertiary": "#ffffff",
-                    "on-primary": "#ffffff",
-                    "on-secondary-container": "#fefcff",
-                    "surface-container-low": "#eff4ff",
-                    "surface-variant": "#d3e4fe",
-                    "on-surface": "#0b1c30",
-                    "outline-variant": "#c6c6cd",
-                    "on-tertiary-container": "#98805d",
-                    "on-primary-fixed": "#131b2e",
-                    "primary-fixed": "#dae2fd",
-                    "on-background": "#0b1c30",
-                    "on-tertiary-fixed-variant": "#574425",
-                    "on-error": "#ffffff",
-                    "inverse-surface": "#213145",
-                    "on-primary-container": "#7c839b",
-                    "primary": "#000000",
-                    "inverse-on-surface": "#eaf1ff",
-                    "secondary-fixed": "#d8e2ff",
-                    "primary-container": "#131b2e",
-                    "background": "#f8f9ff",
-                    "secondary-fixed-dim": "#adc6ff",
-                    "secondary-container": "#2170e4"
-            },
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
             "borderRadius": {
                     "DEFAULT": "0.25rem",
                     "lg": "0.5rem",
@@ -126,7 +109,7 @@
 <nav class="fixed left-0 top-0 h-full w-64 bg-surface border-r border-outline-variant shadow-sm z-50 flex flex-col py-6">
 <!-- Logo & Header -->
 <div class="px-6 mb-8">
-<h1 class="font-headline-md text-headline-md font-bold text-on-surface">GridAlert</h1>
+<h1 class="font-headline-md text-headline-md font-bold text-on-surface">SBEE Alert</h1>
 <p class="font-body-sm text-body-sm text-on-surface-variant opacity-70">Incident Management</p>
 </div>
 <!-- Navigation Links -->

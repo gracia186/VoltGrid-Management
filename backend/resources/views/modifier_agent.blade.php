@@ -4,62 +4,45 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
         theme: {
           extend: {
-            "colors": {
-                    "on-error-container": "#93000a",
-                    "outline-variant": "#c5c6cd",
-                    "surface-container": "#eceef0",
-                    "on-tertiary-fixed-variant": "#004c6e",
-                    "on-surface-variant": "#45474c",
-                    "surface-dim": "#d8dadc",
-                    "on-surface": "#191c1e",
-                    "surface": "#f7f9fb",
-                    "inverse-primary": "#bcc7de",
-                    "on-secondary": "#ffffff",
-                    "tertiary": "#001624",
-                    "background": "#f7f9fb",
-                    "primary": "#091426",
-                    "secondary-fixed-dim": "#adc6ff",
-                    "surface-container-low": "#f2f4f6",
-                    "on-secondary-fixed": "#001a42",
-                    "on-tertiary-container": "#0099d9",
-                    "error": "#ba1a1a",
-                    "on-error": "#ffffff",
-                    "primary-fixed-dim": "#bcc7de",
-                    "on-primary-fixed": "#111c2d",
-                    "surface-container-highest": "#e0e3e5",
-                    "surface-variant": "#e0e3e5",
-                    "secondary": "#0058be",
-                    "primary-container": "#1e293b",
-                    "tertiary-fixed-dim": "#89ceff",
-                    "tertiary-container": "#002c42",
-                    "secondary-container": "#2170e4",
-                    "primary-fixed": "#d8e3fb",
-                    "on-secondary-fixed-variant": "#004395",
-                    "tertiary-fixed": "#c9e6ff",
-                    "on-tertiary": "#ffffff",
-                    "on-primary": "#ffffff",
-                    "on-secondary-container": "#fefcff",
-                    "on-tertiary-fixed": "#001e2f",
-                    "surface-container-lowest": "#ffffff",
-                    "secondary-fixed": "#d8e2ff",
-                    "surface-bright": "#f7f9fb",
-                    "on-primary-container": "#8590a6",
-                    "inverse-surface": "#2d3133",
-                    "surface-tint": "#545f73",
-                    "surface-container-high": "#e6e8ea",
-                    "on-background": "#191c1e",
-                    "on-primary-fixed-variant": "#3c475a",
-                    "outline": "#75777d",
-                    "inverse-on-surface": "#eff1f3",
-                    "error-container": "#ffdad6"
-            },
+          "colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
             "borderRadius": {
                     "DEFAULT": "0.25rem",
                     "lg": "0.5rem",
@@ -77,17 +60,17 @@
                     "gutter": "24px"
             },
             "fontFamily": {
-                    "body-lg": ["Inter"],
-                    "headline-sm": ["Inter"],
-                    "headline-lg": ["Inter"],
-                    "label-md": ["Inter"],
-                    "headline-lg-mobile": ["Inter"],
-                    "display-lg": ["Inter"],
-                    "body-md": ["Inter"],
+                    "body-lg": ["Poppins"],
+                    "headline-sm": ["Poppins"],
+                    "headline-lg": ["Poppins"],
+                    "label-md": ["Poppins"],
+                    "headline-lg-mobile": ["Poppins"],
+                    "display-lg": ["Poppins"],
+                    "body-md": ["Poppins"],
                     "mono-data": ["monospace"],
-                    "label-sm": ["Inter"],
-                    "headline-md": ["Inter"],
-                    "body-sm": ["Inter"]
+                    "label-sm": ["Poppins"],
+                    "headline-md": ["Poppins"],
+                    "body-sm": ["Poppins"]
             },
             "fontSize": {
                     "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],

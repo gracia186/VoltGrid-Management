@@ -7,61 +7,44 @@
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
       tailwind.config = {
         darkMode: "class",
         theme: {
           extend: {
-            "colors": {
-                    "on-secondary-fixed": "#001a42",
-                    "surface-bright": "#f8f9ff",
-                    "outline": "#76777d",
-                    "surface-tint": "#565e74",
-                    "on-secondary-container": "#fefcff",
-                    "surface-container-lowest": "#ffffff",
-                    "secondary-container": "#2170e4",
-                    "on-primary": "#ffffff",
-                    "on-tertiary-fixed-variant": "#574425",
-                    "background": "#f8f9ff",
-                    "on-tertiary-container": "#98805d",
-                    "error-container": "#ffdad6",
-                    "primary-fixed": "#dae2fd",
-                    "secondary-fixed": "#d8e2ff",
-                    "secondary": "#0058be",
-                    "on-primary-fixed-variant": "#3f465c",
-                    "on-error": "#ffffff",
-                    "tertiary-container": "#271901",
-                    "secondary-fixed-dim": "#adc6ff",
-                    "on-surface": "#0b1c30",
-                    "primary-container": "#131b2e",
-                    "primary": "#000000",
-                    "surface": "#f8f9ff",
-                    "inverse-surface": "#213145",
-                    "tertiary-fixed": "#fcdeb5",
-                    "surface-container-low": "#eff4ff",
-                    "on-secondary": "#ffffff",
-                    "inverse-primary": "#bec6e0",
-                    "error": "#ba1a1a",
-                    "surface-variant": "#d3e4fe",
-                    "surface-dim": "#cbdbf5",
-                    "on-tertiary-fixed": "#271901",
-                    "on-background": "#0b1c30",
-                    "outline-variant": "#c6c6cd",
-                    "on-error-container": "#93000a",
-                    "tertiary-fixed-dim": "#dec29a",
-                    "on-secondary-fixed-variant": "#004395",
-                    "on-primary-container": "#7c839b",
-                    "inverse-on-surface": "#eaf1ff",
-                    "surface-container-high": "#dce9ff",
-                    "surface-container": "#e5eeff",
-                    "on-surface-variant": "#45464d",
-                    "surface-container-highest": "#d3e4fe",
-                    "tertiary": "#000000",
-                    "on-primary-fixed": "#131b2e",
-                    "on-tertiary": "#ffffff",
-                    "primary-fixed-dim": "#bec6e0"
-            },
+           "colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
             "borderRadius": {
                     "DEFAULT": "0.25rem",
                     "lg": "0.5rem",
@@ -80,13 +63,13 @@
                     "base": "4px"
             },
             "fontFamily": {
-                    "display-lg": ["Inter"],
-                    "body-sm": ["Inter"],
-                    "title-sm": ["Inter"],
-                    "label-caps": ["Inter"],
-                    "headline-md": ["Inter"],
-                    "display-lg-mobile": ["Inter"],
-                    "body-md": ["Inter"]
+                    "display-lg": ["Poppins"],
+                    "body-sm": ["Poppins"],
+                    "title-sm": ["Poppins"],
+                    "label-caps": ["Poppins"],
+                    "headline-md": ["Poppins"],
+                    "display-lg-mobile": ["Poppins"],
+                    "body-md": ["Poppins"]
             },
             "fontSize": {
                     "display-lg": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
@@ -120,8 +103,8 @@
 <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
 </div>
 <div>
-<h1 class="text-headline-md font-headline-md text-on-surface dark:text-on-primary-container leading-none">GridAlert</h1>
-<p class="text-[10px] font-label-caps text-on-surface-variant uppercase tracking-widest mt-1">Electrical Management</p>
+<h1 class="text-headline-md font-headline-md text-on-surface dark:text-on-primary-container leading-none">SBEE Alert</h1>
+<p class="text-[10px] font-label-caps text-on-surface-variant uppercase tracking-widest mt-1"></p>
 </div>
 </div>
 </div>

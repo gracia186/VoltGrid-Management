@@ -12,7 +12,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Inscription | VoltGrid Management</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <!-- Use the provided Tailwind Config -->
@@ -21,55 +21,38 @@
         darkMode: "class",
         theme: {
           extend: {
-            "colors": {
-                    "on-error-container": "#93000a",
-                    "on-secondary-fixed-variant": "#3f484f",
-                    "surface-dim": "#d9d9e2",
-                    "inverse-primary": "#acc7ff",
-                    "on-primary-fixed-variant": "#004491",
-                    "tertiary-fixed-dim": "#ffb694",
-                    "surface": "#f9f9ff",
-                    "on-secondary-container": "#5b646b",
-                    "on-primary": "#ffffff",
-                    "on-tertiary-fixed-variant": "#7b2f00",
-                    "inverse-on-surface": "#f0f0f9",
-                    "secondary-fixed-dim": "#bfc8d0",
-                    "primary-container": "#0056b3",
-                    "on-tertiary": "#ffffff",
-                    "surface-variant": "#e1e2ea",
-                    "on-tertiary-fixed": "#351000",
-                    "primary-fixed": "#d7e2ff",
-                    "on-secondary": "#ffffff",
-                    "on-error": "#ffffff",
-                    "outline": "#727784",
-                    "surface-container": "#ededf6",
-                    "outline-variant": "#c2c6d4",
-                    "secondary-container": "#d8e1ea",
-                    "tertiary-fixed": "#ffdbcc",
-                    "inverse-surface": "#2e3037",
-                    "secondary-fixed": "#dbe4ed",
-                    "on-background": "#191c21",
-                    "primary": "#003f87",
-                    "on-tertiary-container": "#ffc2a7",
-                    "surface-tint": "#115cb9",
-                    "on-secondary-fixed": "#141d23",
-                    "secondary": "#575f67",
-                    "primary-fixed-dim": "#acc7ff",
-                    "on-surface-variant": "#424752",
-                    "background": "#f9f9ff",
-                    "tertiary": "#722b00",
-                    "surface-container-low": "#f2f3fc",
-                    "on-surface": "#191c21",
-                    "error": "#ba1a1a",
-                    "surface-container-highest": "#e1e2ea",
-                    "tertiary-container": "#983c00",
-                    "on-primary-container": "#bbd0ff",
-                    "error-container": "#ffdad6",
-                    "surface-bright": "#f9f9ff",
-                    "surface-container-high": "#e7e8f0",
-                    "on-primary-fixed": "#001a40",
-                    "surface-container-lowest": "#ffffff"
-            },
+          "colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
             "borderRadius": {
                     "DEFAULT": "0.25rem",
                     "lg": "0.5rem",
@@ -89,15 +72,15 @@
             },
             "fontFamily": {
                     "code-sm": ["monospace"],
-                    "headline-lg": ["Inter"],
-                    "label-md": ["Inter"],
-                    "body-md": ["Inter"],
-                    "headline-sm": ["Inter"],
-                    "headline-lg-mobile": ["Inter"],
-                    "display-lg": ["Inter"],
-                    "body-sm": ["Inter"],
-                    "headline-md": ["Inter"],
-                    "body-lg": ["Inter"]
+                    "headline-lg": ["Poppins"],
+                    "label-md": ["Poppins"],
+                    "body-md": ["Poppins"],
+                    "headline-sm": ["Poppins"],
+                    "headline-lg-mobile": ["Poppins"],
+                    "display-lg": ["Poppins"],
+                    "body-sm": ["Poppins"],
+                    "headline-md": ["Poppins"],
+                    "body-lg": ["Poppins"]
             },
             "fontSize": {
                     "code-sm": ["13px", {"lineHeight": "18px", "fontWeight": "400"}],
@@ -160,7 +143,10 @@ setTimeout(() => {
 <div class="max-w-md w-full space-y-8">
 <!-- Header & Logo -->
 <div class="flex flex-col items-center md:items-start space-y-4">
-<img alt="Logo VoltGrid" class="h-16 w-16 object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLv13gda-hjv7xC1NBbRzBHAuJ1-4NaHvqI9gTablKlS8IZbE3Hrz9PUCKWaCgVt_ePMBpoB6gu8klQx6Wd4LiVaLvA_d0WRTvNkkjU_8McgUvnAPsrP7Nc0ndGN_zUungLmjqDBy-vMpw1pBaTcC5RBRv2UVgbeUDv3VW7mKUPkQrQvd8iCVdTWSgkmptZQXjUqk9L7y2H90pkiHxfYPMyrSiFzCiqaf9T6k_we07f8WzIceOl-5xB3OyDC"/>
+<img
+    src="{{ asset('images/Logo-sbee-transparent.png') }}"
+    alt="Logo SBEE"
+    class="h-25 w-25 object-contain">
 <div class="text-center md:text-left">
 <h1 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">Créer un compte</h1>
 <p class="font-body-md text-on-surface-variant mt-2">Rejoignez la plateforme de gestion d'énergie en tant que client.</p>
@@ -244,7 +230,7 @@ setTimeout(() => {
 <div class="bg-white/10 backdrop-blur-md p-8 rounded-xl border border-white/20">
 <h2 class="font-display-lg text-display-lg leading-tight mb-6">L'avenir de l'énergie</h2>
 <p class="font-body-lg text-on-primary/90 mb-8">
-                        VoltGrid transforme la gestion des services publics grâce à l'analyse prédictive en temps réel. Anticipez les pannes, optimisez la distribution et gérez vos actifs avec une précision inégalée.
+                        GridAlert transforme la gestion des services publics grâce à l'analyse prédictive en temps réel. Anticipez les pannes, optimisez la distribution et gérez vos actifs avec une précision inégalée.
                     </p>
 <div class="flex items-center space-x-4">
 <div class="flex -space-x-2">
@@ -258,7 +244,7 @@ setTimeout(() => {
                                 +4k
                             </div>
 </div>
-<p class="font-label-md text-white/80">Utilisé par plus de 4,000 gestionnaires de réseau à travers l'Europe.</p>
+<p class="font-label-md text-white/80">Utilisé par plus de 4,000 gestionnaires de réseau à travers l'Afrique.</p>
 </div>
 </div>
 </div>

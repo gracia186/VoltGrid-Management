@@ -4,8 +4,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Ajouter une catégorie | GridAlert</title>
-<!-- Google Fonts: Hanken Grotesk & Inter -->
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Hanken Grotesk & Poppins -->
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <!-- Material Symbols -->
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -17,54 +17,37 @@
           theme: {
             extend: {
               "colors": {
-                      "secondary-fixed": "#d8e2ff",
-                      "tertiary-fixed": "#fadfb8",
-                      "on-tertiary-fixed-variant": "#564427",
-                      "surface-container": "#eceef0",
-                      "on-secondary-container": "#fefcff",
-                      "primary": "#091426",
-                      "on-secondary": "#ffffff",
-                      "on-error": "#ffffff",
-                      "on-background": "#191c1e",
-                      "tertiary-fixed-dim": "#ddc39d",
-                      "surface-tint": "#545f73",
-                      "on-surface-variant": "#45474c",
-                      "surface-container-low": "#f2f4f6",
-                      "surface-container-lowest": "#ffffff",
-                      "on-tertiary-container": "#a38c6a",
-                      "tertiary-container": "#35260c",
-                      "error": "#ba1a1a",
-                      "on-secondary-fixed": "#001a42",
-                      "on-primary-container": "#8590a6",
-                      "background": "#f7f9fb",
-                      "surface-variant": "#e0e3e5",
-                      "outline": "#75777d",
-                      "surface-container-high": "#e6e8ea",
-                      "surface": "#f7f9fb",
-                      "error-container": "#ffdad6",
-                      "on-tertiary": "#ffffff",
-                      "inverse-surface": "#2d3133",
-                      "surface-dim": "#d8dadc",
-                      "on-tertiary-fixed": "#271902",
-                      "on-secondary-fixed-variant": "#004395",
-                      "secondary": "#0058be",
-                      "on-primary-fixed": "#111c2d",
-                      "surface-bright": "#f7f9fb",
-                      "primary-container": "#1e293b",
-                      "inverse-on-surface": "#eff1f3",
-                      "tertiary": "#1e1200",
-                      "on-surface": "#191c1e",
-                      "surface-container-highest": "#e0e3e5",
-                      "inverse-primary": "#bcc7de",
-                      "on-primary-fixed-variant": "#3c475a",
-                      "secondary-container": "#2170e4",
-                      "outline-variant": "#c5c6cd",
-                      "primary-fixed-dim": "#bcc7de",
-                      "secondary-fixed-dim": "#adc6ff",
-                      "primary-fixed": "#d8e3fb",
-                      "on-error-container": "#93000a",
-                      "on-primary": "#ffffff"
-              },
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#f9a825",
+    "secondary-container": "#f9a825",
+    "on-secondary": "#000000",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#000000",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
               "borderRadius": {
                       "DEFAULT": "0.125rem",
                       "lg": "0.25rem",
@@ -82,11 +65,11 @@
                       "stack-lg": "24px"
               },
               "fontFamily": {
-                      "body-sm": ["Inter"],
+                      "body-sm": ["Poppins"],
                       "headline-md": ["Hanken Grotesk"],
                       "headline-sm": ["Hanken Grotesk"],
-                      "label-sm": ["Inter"],
-                      "body-md": ["Inter"]
+                      "label-sm": ["Poppins"],
+                      "body-md": ["Poppins"]
               },
               "fontSize": {
                       "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],

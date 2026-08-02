@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\ActionsAgent;
 use App\Models\Incidents;
 use App\Models\ActionsAdmin;
 
@@ -53,6 +54,10 @@ if ($request->filled('recherche')) {
     ->latest()
     ->take(5)
     ->get();
+    $actionsAgent = ActionsAgent::with('agent')
+    ->latest()
+    ->take(5)
+    ->get();
 
     return view('tableau_de_bord', compact(
         'totalIncidents',
@@ -61,7 +66,8 @@ if ($request->filled('recherche')) {
         'incidentsRésolus',
         'incidents',
         'activitesRecentes',
-        'actionsAdmin'
+        'actionsAdmin',
+        'actionsAgent'
     ));
 }
 }

@@ -11,7 +11,7 @@
       rel="stylesheet"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap"
       rel="stylesheet"
     />
     <link
@@ -23,55 +23,34 @@
         darkMode: "class",
         theme: {
           extend: {
-            colors: {
-              "on-error-container": "#93000a",
-              "surface-dim": "#d9d9e2",
-              "surface-bright": "#f9f9ff",
-              "outline-variant": "#c2c6d4",
-              "on-primary": "#ffffff",
-              "on-secondary-fixed-variant": "#3f484f",
-              "on-secondary-fixed": "#141d23",
-              "on-primary-fixed-variant": "#004491",
-              "secondary-fixed": "#dbe4ed",
-              "secondary-fixed-dim": "#bfc8d0",
-              "on-background": "#191c21",
-              "tertiary-fixed-dim": "#ffb694",
-              "on-surface-variant": "#424752",
-              background: "#f9f9ff",
-              tertiary: "#722b00",
-              "surface-container-high": "#e7e8f0",
-              "tertiary-container": "#983c00",
-              "on-tertiary-fixed": "#351000",
-              "on-tertiary-container": "#ffc2a7",
-              "primary-container": "#0056b3",
-              "surface-container-highest": "#e1e2ea",
-              "tertiary-fixed": "#ffdbcc",
-              "surface-tint": "#115cb9",
-              "secondary-container": "#d8e1ea",
-              "error-container": "#ffdad6",
-              "surface-container-low": "#f2f3fc",
-              "on-tertiary": "#ffffff",
-              "on-secondary": "#ffffff",
-              "on-primary-container": "#bbd0ff",
-              "on-primary-fixed": "#001a40",
-              "surface-variant": "#e1e2ea",
-              outline: "#727784",
-              "on-tertiary-fixed-variant": "#7b2f00",
-              "surface-container-lowest": "#ffffff",
-              "on-error": "#ffffff",
-              "on-secondary-container": "#5b646b",
-              secondary: "#575f67",
-              "inverse-on-surface": "#f0f0f9",
-              error: "#ba1a1a",
-              "primary-fixed": "#d7e2ff",
-              "inverse-primary": "#acc7ff",
-              "inverse-surface": "#2e3037",
-              "primary-fixed-dim": "#acc7ff",
-              surface: "#f9f9ff",
-              "on-surface": "#191c21",
-              primary: "#003f87",
-              "surface-container": "#ededf6",
-            },
+"colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#000000",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
             borderRadius: {
               DEFAULT: "0.25rem",
               lg: "0.5rem",
@@ -91,15 +70,15 @@
             },
             fontFamily: {
               "code-sm": ["monospace"],
-              "headline-lg-mobile": ["Inter"],
-              "headline-md": ["Inter"],
-              "headline-lg": ["Inter"],
-              "headline-sm": ["Inter"],
-              "label-md": ["Inter"],
-              "display-lg": ["Inter"],
-              "body-md": ["Inter"],
-              "body-lg": ["Inter"],
-              "body-sm": ["Inter"],
+              "headline-lg-mobile": ["Poppins"],
+              "headline-md": ["Poppins"],
+              "headline-lg": ["Poppins"],
+              "headline-sm": ["Poppins"],
+              "label-md": ["Poppins"],
+              "display-lg": ["Poppins"],
+              "body-md": ["Poppins"],
+              "body-lg": ["Poppins"],
+              "body-sm": ["Poppins"],
             },
             fontSize: {
               "code-sm": ["13px", { lineHeight: "18px", fontWeight: "400" }],
@@ -154,113 +133,7 @@
     </style>
   </head>
   <body class="bg-background text-on-background min-h-screen flex w-full">
-    <!-- SideNavBar -->
-    <nav
-      class="hidden md:flex bg-surface-container-lowest dark:bg-surface-container-low h-screen w-64 flex-shrink-0 border-r border-outline-variant dark:border-outline flex flex-col py-lg px-md gap-sm"
-    >
-      <div class="mb-xl px-sm">
-        <div class="flex items-center gap-sm">
-          <img
-            alt="Utility Grid Logo"
-            class="w-8 h-8 rounded-DEFAULT"
-            data-alt="A minimalist, corporate enterprise software logo featuring a stylized power grid or network node in shades of deep blue and crisp white. High-contrast, clean lines, professional utility aesthetic."
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW3GXZSy1Aw7TudxIllxys_JptjiSb2xvCGRMa2UXtsPGuF12n2U8zwiZHYOP73ykBW5CY7-SMH6nqucGMHwxxzVgU4DPjLG37Mao6msucSn8COU8sBJD-sKTGDU7JY_9ILcxNwswxlW8XtWV9vdsg2piqxa91tA0juVdlQ9MwPyNk_n_Xyw1C-qCsiM1lBnR1mRYh8pm9sXkhiCjPFH1n45l505_X-BzbHZUb-HiLFew1GY-V81r9ntFSWeoUTWsk2GL-EqB9i6Gd"
-          />
-          <div>
-            <h1
-              class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed"
-            >
-              GridOps Pro
-            </h1>
-            <p class="font-label-md text-label-md text-secondary">
-              Enterprise Utility Manager
-            </p>
-          </div>
-        </div>
-      </div>
-      <div class="flex-1 flex flex-col gap-xs overflow-y-auto">
-        <!-- Inactive -->
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="/tableau-de-bord"
-        >
-          <span
-            class="material-symbols-outlined text-secondary group-hover:text-primary"
-            >dashboard</span
-          >
-          <span>Tableau de bord</span>
-        </a>
-        <!-- Active (Incidents context) -->
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg text-primary font-bold border-r-4 border-primary bg-secondary-container/30 transition-colors group"
-          href="#"
-        >
-          <span
-            class="material-symbols-outlined text-primary"
-            style="font-variation-settings: &quot;FILL&quot; 1"
-            >warning</span
-          >
-          <span>Incidents</span>
-        </a>
-        <!-- Inactive -->
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="/gestion-des-categories"
-        >
-          <span
-            class="material-symbols-outlined text-secondary group-hover:text-primary"
-            >category</span
-          >
-          <span>Categories</span>
-        </a>
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="/gestion-des-agents"
-        >
-          <span
-            class="material-symbols-outlined text-secondary group-hover:text-primary"
-            >engineering</span
-          >
-          <span> Agents</span>
-        </a>
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="/gestion-des-utilisateurs"
-        >
-          <span
-            class="material-symbols-outlined text-secondary group-hover:text-primary"
-            >group</span
-          >
-          <span>Utilisateurs</span>
-        </a>
-      
-      </div>
-      <div
-        class="mt-auto border-t border-outline-variant dark:border-outline pt-sm flex flex-col gap-xs"
-      >
-        <a
-          class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-secondary font-body-md group"
-          href="/profil-administrateur"
-        >
-          <span
-            class="material-symbols-outlined text-secondary group-hover:text-primary"
-            >account_circle</span
-          >
-          <span>Profil</span>
-        </a>
-         <form action="{{ route('deconnexion') }}" method="POST">
-          @csrf
-            <button 
-                type="submit"
-                class="w-full flex items-center gap-md px-md py-sm rounded-lg text-secondary font-body-md hover:bg-surface-container-high transition-colors"
-            >
-                <span class="material-symbols-outlined">logout</span>
-                <span>Déconnexion</span>
-            </button>
-          </a>
-          </form>
-      </div>
-    </nav>
+   
     <!-- Main Content Area -->
     <div class="flex-1 flex flex-col min-w-0 overflow-hidden">
       <!-- TopNavBar (Mobile mainly, or contextual header on desktop) -->
@@ -502,133 +375,7 @@
             <!-- Sidebar Column -->
             <div class="col-span-1 md:col-span-4 flex flex-col gap-lg">
               <!-- Assigned Agent Info -->
-              <div
-                class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg shadow-[0_4px_12px_rgba(0,0,0,0.05)]"
-              >
-                <h3
-                  class="font-headline-sm text-headline-sm text-on-surface mb-md pb-sm border-b border-outline-variant"
-                >
-                  Agent Assigné
-                </h3>
-                <div class="flex items-center gap-md mb-md">
-                  <img
-                    alt="Agent technique"
-                    class="w-16 h-16 rounded-full border-2 border-primary-container object-cover"
-                    data-alt="A professional headshot of a middle-aged male technical engineer wearing a safety helmet and high-visibility vest. The background is a slightly blurred industrial setting. Bright, clear lighting."
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0Dei2BaGuMV_PvTxL55P9gfnTfsI2x8TZWF0ca4agxLcEse9lTyTEQ5_e1G7rHQjkfKjxd9e5LNnzR_d4p3WMf4_h__L3uWOhx0bG_iU6KHL3j_qZaC6h_4flShgtz7QemIItIsZ9_MTohD7r_0Q5ig6nIaLS0O4w46hEPqX1HCf3zJmQJ_qng5ruk9wmeOMoLwyrBFqDtkV9xWj5lC5jdEnDVxTe9g_qSuCHqQbPPlNYeoFrpR_ykJTnEkTUPMdLcZhmAE0lEG2s"
-                  />
-                  <div>
-                    <p
-                      class="font-body-lg text-body-lg font-bold text-on-surface"
-                    >
-                      Jean-Luc Moreau
-                    </p>
-                    <p class="font-body-sm text-body-sm text-secondary">
-                      Ingénieur Haute Tension Senior
-                    </p>
-                  </div>
-                </div>
-                <div class="flex flex-col gap-sm">
-                  <div
-                    class="flex justify-between items-center p-sm bg-surface-container-low rounded-DEFAULT"
-                  >
-                    <span
-                      class="text-body-sm font-body-sm text-secondary flex items-center gap-xs"
-                      ><span class="material-symbols-outlined text-sm"
-                        >call</span
-                      >
-                      Contact</span
-                    >
-                    <span
-                      class="text-body-sm font-body-sm text-on-surface font-code-sm"
-                      >+33 6 12 34 56 78</span
-                    >
-                  </div>
-                  <div
-                    class="flex justify-between items-center p-sm bg-surface-container-low rounded-DEFAULT"
-                  >
-                    <span
-                      class="text-body-sm font-body-sm text-secondary flex items-center gap-xs"
-                      ><span class="material-symbols-outlined text-sm"
-                        >timer</span
-                      >
-                      Temps sur site</span
-                    >
-                    <span class="text-body-sm font-body-sm text-on-surface"
-                      >1h 45m</span
-                    >
-                  </div>
-                </div>
-              </div>
-              <!-- Status Timeline -->
-              <div
-                class="bg-surface-container-lowest border border-outline-variant rounded-lg p-lg shadow-[0_4px_12px_rgba(0,0,0,0.05)]"
-              >
-                <h3
-                  class="font-headline-sm text-headline-sm text-on-surface mb-md pb-sm border-b border-outline-variant"
-                >
-                  Historique
-                </h3>
-                <div class="relative pl-sm">
-                  <!-- Vertical Line -->
-                  <div
-                    class="absolute left-[15px] top-2 bottom-2 w-[2px] bg-outline-variant"
-                  ></div>
-                  <div class="flex flex-col gap-md">
-                    <!-- Timeline Item (Current) -->
-                    <div class="relative pl-lg">
-                      <div
-                        class="absolute left-[-5px] top-1 w-3 h-3 rounded-full bg-error border-2 border-white dark:border-surface-container-lowest shadow-sm z-10"
-                      ></div>
-                      <div class="flex flex-col">
-                        <span class="font-label-md text-label-md text-secondary"
-                          >Aujourd'hui, 10:30 AM</span
-                        >
-                        <span
-                          class="font-body-sm text-body-sm font-bold text-on-surface"
-                          >Intervention en cours</span
-                        >
-                        <span class="font-body-sm text-body-sm text-secondary"
-                          >Équipe technique sur place effectuant des tests
-                          diagnostiques.</span
-                        >
-                      </div>
-                    </div>
-                    <!-- Timeline Item -->
-                    <div class="relative pl-lg">
-                      <div
-                        class="absolute left-[-5px] top-1 w-3 h-3 rounded-full bg-primary border-2 border-white dark:border-surface-container-lowest z-10"
-                      ></div>
-                      <div class="flex flex-col">
-                        <span class="font-label-md text-label-md text-secondary"
-                          >Aujourd'hui, 09:15 AM</span
-                        >
-                        <span
-                          class="font-body-sm text-body-sm font-bold text-on-surface"
-                          >Agent Assigné</span
-                        >
-                        <span class="font-body-sm text-body-sm text-secondary"
-                          >Jean-Luc Moreau a été dépêché sur le site.</span
-                        >
-                      </div>
-                    </div>
-                    <!-- Timeline Item -->
-                    <div class="relative pl-lg">
-                      <div
-                        class="absolute left-[-5px] top-1 w-3 h-3 rounded-full bg-outline border-2 border-white dark:border-surface-container-lowest z-10"
-                      ></div>
-                      <div class="flex flex-col">
-                        <span class="font-label-md text-label-md text-secondary"
-                          >Aujourd'hui, 08:45 AM</span
-                        >
-                        <span
-                          class="font-body-sm text-body-sm font-bold text-on-surface"
-                          >Incident Signalé</span
-                        >
-                        <span class="font-body-sm text-body-sm text-secondary"
-                          >Alerte automatique du système SCADA.</span
-                        >
-                      </div>
+            
                     </div>
                   </div>
                 </div>

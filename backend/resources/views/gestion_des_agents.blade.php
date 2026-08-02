@@ -5,7 +5,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>GridAlert - Gestion des agents</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
 <style>
@@ -24,55 +24,38 @@
           darkMode: "class",
           theme: {
             extend: {
-              "colors": {
-                      "on-primary-fixed-variant": "#3f465c",
-                      "surface-variant": "#d3e4fe",
-                      "inverse-on-surface": "#eaf1ff",
-                      "surface-dim": "#cbdbf5",
-                      "on-background": "#0b1c30",
-                      "on-secondary-fixed-variant": "#004395",
-                      "secondary-fixed": "#d8e2ff",
-                      "on-tertiary-fixed": "#271901",
-                      "on-tertiary": "#ffffff",
-                      "on-primary-container": "#7c839b",
-                      "tertiary": "#000000",
-                      "on-secondary": "#ffffff",
-                      "on-surface-variant": "#45464d",
-                      "surface-container-low": "#eff4ff",
-                      "surface-container-high": "#dce9ff",
-                      "on-tertiary-fixed-variant": "#574425",
-                      "on-primary": "#ffffff",
-                      "error-container": "#ffdad6",
-                      "surface-container": "#e5eeff",
-                      "tertiary-container": "#271901",
-                      "surface-bright": "#f8f9ff",
-                      "inverse-surface": "#213145",
-                      "tertiary-fixed-dim": "#dec29a",
-                      "surface": "#f8f9ff",
-                      "on-error": "#ffffff",
-                      "on-primary-fixed": "#131b2e",
-                      "secondary-container": "#2170e4",
-                      "outline-variant": "#c6c6cd",
-                      "secondary": "#0058be",
-                      "on-surface": "#0b1c30",
-                      "on-error-container": "#93000a",
-                      "error": "#ba1a1a",
-                      "surface-tint": "#565e74",
-                      "primary": "#000000",
-                      "primary-container": "#131b2e",
-                      "on-secondary-container": "#fefcff",
-                      "inverse-primary": "#bec6e0",
-                      "background": "#f8f9ff",
-                      "tertiary-fixed": "#fcdeb5",
-                      "surface-container-lowest": "#ffffff",
-                      "on-tertiary-container": "#98805d",
-                      "primary-fixed": "#dae2fd",
-                      "primary-fixed-dim": "#bec6e0",
-                      "secondary-fixed-dim": "#adc6ff",
-                      "on-secondary-fixed": "#001a42",
-                      "outline": "#76777d",
-                      "surface-container-highest": "#d3e4fe"
-              },
+"colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
               "borderRadius": {
                       "DEFAULT": "0.25rem",
                       "lg": "0.5rem",
@@ -91,13 +74,13 @@
                       "gutter": "24px"
               },
               "fontFamily": {
-                      "body-sm": ["Inter"],
-                      "body-md": ["Inter"],
-                      "title-sm": ["Inter"],
-                      "display-lg": ["Inter"],
-                      "display-lg-mobile": ["Inter"],
-                      "label-caps": ["Inter"],
-                      "headline-md": ["Inter"]
+                      "body-sm": ["Poppins"],
+                      "body-md": ["Poppins"],
+                      "title-sm": ["Poppins"],
+                      "display-lg": ["Poppins"],
+                      "display-lg-mobile": ["Poppins"],
+                      "label-caps": ["Poppins"],
+                      "headline-md": ["Poppins"]
               },
               "fontSize": {
                       "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
@@ -124,7 +107,7 @@
 <span class="material-symbols-outlined">bolt</span>
 </div>
 <div>
-<h1 class="text-headline-md font-headline-md text-on-surface leading-none">GridAlert</h1>
+<h1 class="text-headline-md font-headline-md text-on-surface leading-none">SBEE Alert</h1>
 <p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold mt-1">Electrical Management</p>
 </div>
 </div>

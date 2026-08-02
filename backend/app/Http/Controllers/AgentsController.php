@@ -1,7 +1,8 @@
 <?php
 
 namespace App\Http\Controllers;
-
+use App\Models\Incidents;
+use Illuminate\Support\Facades\Auth;
 use App\Models\Utilisateurs;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Hash;
@@ -103,6 +104,32 @@ public function store(Request $request)
 
     return redirect('/gestion-des-agents')
         ->with('success', 'Agent modifié avec succès.');
+}
+public function dashboard()
+{
+    $incidents = Incidents::where('id_agent', Auth::id())->get();
+
+    $incidentsEnAttente = Incidents::where('id_agent', Auth::id())
+        ->where('statut', 'En attente')
+        ->count();
+
+    $incidentsEnCours = Incidents::where('id_agent', Auth::id())
+        ->where('statut', 'En cours')
+        ->count();
+
+    $incidentsRésolus = Incidents::where('id_agent', Auth::id())
+        ->where('statut', 'Résolu')
+        ->count();
+
+
+    return view('tableau_de_bord_agent_technique', compact(
+        'incidents',
+        'incidentsEnAttente',
+        'incidentsEnCours',
+        'incidentsRésolus'
+    ));
+
+    return view('tableau_de_bord_agent_technique', compact('incidents'));
 }
 
 

@@ -11,6 +11,7 @@ class Utilisateurs extends Authenticatable
 {
     return $this->hasMany(Incidents::class, 'id_utilisateur');
 }
+public $timestamps = true;
 protected $table = 'utilisateurs';
 protected $fillable = [
     'nom',
@@ -19,4 +20,5 @@ protected $fillable = [
     'mot_de_passe',
     'role'
 ];
+
 }

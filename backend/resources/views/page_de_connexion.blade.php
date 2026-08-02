@@ -19,62 +19,45 @@
 <title>VoltGrid Management - Connexion</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
-                    "colors": {
-                        "on-error-container": "#93000a",
-                        "surface-dim": "#d9d9e2",
-                        "surface-bright": "#f9f9ff",
-                        "outline-variant": "#c2c6d4",
-                        "on-primary": "#ffffff",
-                        "on-secondary-fixed-variant": "#3f484f",
-                        "on-secondary-fixed": "#141d23",
-                        "on-primary-fixed-variant": "#004491",
-                        "secondary-fixed": "#dbe4ed",
-                        "secondary-fixed-dim": "#bfc8d0",
-                        "on-background": "#191c21",
-                        "tertiary-fixed-dim": "#ffb694",
-                        "on-surface-variant": "#424752",
-                        "background": "#f9f9ff",
-                        "tertiary": "#722b00",
-                        "surface-container-high": "#e7e8f0",
-                        "tertiary-container": "#983c00",
-                        "on-tertiary-fixed": "#351000",
-                        "on-tertiary-container": "#ffc2a7",
-                        "primary-container": "#0056b3",
-                        "surface-container-highest": "#e1e2ea",
-                        "tertiary-fixed": "#ffdbcc",
-                        "surface-tint": "#115cb9",
-                        "secondary-container": "#d8e1ea",
-                        "error-container": "#ffdad6",
-                        "surface-container-low": "#f2f3fc",
-                        "on-tertiary": "#ffffff",
-                        "on-secondary": "#ffffff",
-                        "on-primary-container": "#bbd0ff",
-                        "on-primary-fixed": "#001a40",
-                        "surface-variant": "#e1e2ea",
-                        "outline": "#727784",
-                        "on-tertiary-fixed-variant": "#7b2f00",
-                        "surface-container-lowest": "#ffffff",
-                        "on-error": "#ffffff",
-                        "on-secondary-container": "#5b646b",
-                        "secondary": "#575f67",
-                        "inverse-on-surface": "#f0f0f9",
-                        "error": "#ba1a1a",
-                        "primary-fixed": "#d7e2ff",
-                        "inverse-primary": "#acc7ff",
-                        "inverse-surface": "#2e3037",
-                        "primary-fixed-dim": "#acc7ff",
-                        "surface": "#f9f9ff",
-                        "on-surface": "#191c21",
-                        "primary": "#003f87",
-                        "surface-container": "#ededf6"
-                    },
+                   "colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
                     "borderRadius": {
                         "DEFAULT": "0.25rem",
                         "lg": "0.5rem",
@@ -94,15 +77,15 @@
                     },
                     "fontFamily": {
                         "code-sm": ["monospace"],
-                        "headline-lg-mobile": ["Inter"],
-                        "headline-md": ["Inter"],
-                        "headline-lg": ["Inter"],
-                        "headline-sm": ["Inter"],
-                        "label-md": ["Inter"],
-                        "display-lg": ["Inter"],
-                        "body-md": ["Inter"],
-                        "body-lg": ["Inter"],
-                        "body-sm": ["Inter"]
+                        "headline-lg-mobile": ["Poppins"],
+                        "headline-md": ["Poppins"],
+                        "headline-lg": ["Poppins"],
+                        "headline-sm": ["Poppins"],
+                        "label-md": ["Poppins"],
+                        "display-lg": ["Poppins"],
+                        "body-md": ["Poppins"],
+                        "body-lg": ["Poppins"],
+                        "body-sm": ["Poppins"]
                     },
                     "fontSize": {
                         "code-sm": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
@@ -152,8 +135,11 @@
 <div class="max-w-md w-full mx-auto">
 <!-- Logo & Branding -->
 <div class="mb-xl flex flex-col items-center lg:items-start">
-<img alt="VoltGrid Management Logo" class="w-24 h-24 mb-lg object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmZiSqu0qHMIHaz0aw5845_Vmil5BTJ4EaoMVfmgS9tg4RnwyUFUkTzEmeGr7YzZ6ztdtZvXrvGaIDV-kaOrgoIjZXvShlGYO6ew2BpFZ8yHvQab-4HzzViDmcVC7vG0MKXjyEDcZ-dCPDmQCHrNrbtnaZYL9S15uD13b4oH4eAFwUvprNDoq_EQZt8XPXEbVt5yjrPWYGB4RZi98Wf-CKUinAGnhAPG7flJoE0USNJASO7lmnZZ-46xU9gwCaSk5OKqYyZeTAR0b2">
-<h1 class="font-headline-lg text-headline-lg text-primary text-center lg:text-left mb-sm">VoltGrid Management</h1>
+<img
+    src="{{ asset('images/Logo-sbee-transparent.png') }}"
+    alt="Logo SBEE"
+    class="h-26 w-20 object-contain">
+<h1 class="font-headline-lg text-headline-lg text-primary text-center lg:text-left mb-sm">SBEE Alert </h1>
 <p class="font-body-md text-body-md text-on-surface-variant text-center lg:text-left">Gestion d'infrastructure électrique d'entreprise</p>
 </div>
 <!-- Form -->
@@ -204,7 +190,7 @@
                         </button>
 </div><div class="text-center mt-sm">
     <p class="font-body-sm text-body-sm text-on-surface-variant">
-        Pas encore de compte ? <a class="font-label-md text-label-md text-primary hover:text-primary-container transition-colors" href="/inscription">S'inscrire</a>
+        <a class="font-label-md text-label-md text-primary hover:text-primary-container transition-colors" href="/inscription"></a>
     </p>
 </div>
 </form>
@@ -213,6 +199,13 @@
 <p class="font-body-sm text-body-sm text-on-surface-variant">
                         Besoin d'aide ? <a class="font-label-md text-label-md text-primary hover:underline" href="#">Contacter le support technique</a>
 </p>
+<p><a href="/inscription" class="a">S'inscrire</a></p>
+<style>
+   .a{
+    color:red;
+
+    }
+</style>
 </div>
 </div>
 </div>

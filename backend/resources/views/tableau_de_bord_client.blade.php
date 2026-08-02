@@ -15,7 +15,7 @@
       rel="stylesheet"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100..900&display=swap"
       rel="stylesheet"
     />
     <style>
@@ -39,55 +39,38 @@
         darkMode: "class",
         theme: {
           extend: {
-            colors: {
-              "on-error-container": "#93000a",
-              "surface-dim": "#d9d9e2",
-              "surface-bright": "#f9f9ff",
-              "outline-variant": "#c2c6d4",
-              "on-primary": "#ffffff",
-              "on-secondary-fixed-variant": "#3f484f",
-              "on-secondary-fixed": "#141d23",
-              "on-primary-fixed-variant": "#004491",
-              "secondary-fixed": "#dbe4ed",
-              "secondary-fixed-dim": "#bfc8d0",
-              "on-background": "#191c21",
-              "tertiary-fixed-dim": "#ffb694",
-              "on-surface-variant": "#424752",
-              background: "#f9f9ff",
-              tertiary: "#722b00",
-              "surface-container-high": "#e7e8f0",
-              "tertiary-container": "#983c00",
-              "on-tertiary-fixed": "#351000",
-              "on-tertiary-container": "#ffc2a7",
-              "primary-container": "#0056b3",
-              "surface-container-highest": "#e1e2ea",
-              "tertiary-fixed": "#ffdbcc",
-              "surface-tint": "#115cb9",
-              "secondary-container": "#d8e1ea",
-              "error-container": "#ffdad6",
-              "surface-container-low": "#f2f3fc",
-              "on-tertiary": "#ffffff",
-              "on-secondary": "#ffffff",
-              "on-primary-container": "#bbd0ff",
-              "on-primary-fixed": "#001a40",
-              "surface-variant": "#e1e2ea",
-              outline: "#727784",
-              "on-tertiary-fixed-variant": "#7b2f00",
-              "surface-container-lowest": "#ffffff",
-              "on-error": "#ffffff",
-              "on-secondary-container": "#5b646b",
-              secondary: "#575f67",
-              "inverse-on-surface": "#f0f0f9",
-              error: "#ba1a1a",
-              "primary-fixed": "#d7e2ff",
-              "inverse-primary": "#acc7ff",
-              "inverse-surface": "#2e3037",
-              "primary-fixed-dim": "#acc7ff",
-              surface: "#f9f9ff",
-              "on-surface": "#191c21",
-              primary: "#003f87",
-              "surface-container": "#ededf6",
-            },
+           "colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
             borderRadius: {
               DEFAULT: "0.25rem",
               lg: "0.5rem",
@@ -107,15 +90,15 @@
             },
             fontFamily: {
               "code-sm": ["monospace"],
-              "headline-lg-mobile": ["Inter"],
-              "headline-md": ["Inter"],
-              "headline-lg": ["Inter"],
-              "headline-sm": ["Inter"],
-              "label-md": ["Inter"],
-              "display-lg": ["Inter"],
-              "body-md": ["Inter"],
-              "body-lg": ["Inter"],
-              "body-sm": ["Inter"],
+              "headline-lg-mobile": ["Poppins"],
+              "headline-md": ["Poppins"],
+              "headline-lg": ["Poppins"],
+              "headline-sm": ["Poppins"],
+              "label-md": ["Poppins"],
+              "display-lg": ["Poppins"],
+              "body-md": ["Poppins"],
+              "body-lg": ["Poppins"],
+              "body-sm": ["Poppins"],
             },
             fontSize: {
               "code-sm": ["13px", { lineHeight: "18px", fontWeight: "400" }],
@@ -371,129 +354,7 @@
                 </button>
               </div>
               <!-- Active Incident Tracker -->
-              <section
-                class="bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm overflow-hidden"
-              >
-                <div
-                  class="border-b border-outline-variant px-lg py-md bg-surface-container-lowest flex justify-between items-center"
-                >
-                  <h3
-                    class="font-headline-sm text-headline-sm font-bold text-on-surface"
-                  >
-                    Mes incidents déclarés (En cours)
-                  </h3>
-                  <span
-                    class="bg-error-container text-on-error-container font-label-md text-label-md px-3 py-1 rounded-full flex items-center gap-xs"
-                  >
-                    <span
-                      class="w-2 h-2 rounded-full bg-error animate-pulse"
-                    ></span>
-                    1 Actif
-                  </span>
-                </div>
-                <div class="p-lg">
-                  <div class="flex flex-col gap-sm">
-                    <div class="flex justify-between items-start mb-md">
-                      <div>
-                        <p
-                          class="font-label-md text-label-md text-outline uppercase tracking-wider"
-                        >
-                          INC-2023-8472
-                        </p>
-                        <h4
-                          class="font-headline-sm text-headline-sm font-semibold text-on-surface mt-xs"
-                        >
-                          Câble sectionné - Secteur Nord
-                        </h4>
-                        <p
-                          class="font-body-sm text-body-sm text-on-surface-variant mt-xs"
-                        >
-                          Signalé le 12 Oct 2023, 14:30
-                        </p>
-                      </div>
-                    </div>
-                    <!-- Status Timeline -->
-                    <div class="relative mt-md">
-                      <div
-                        class="absolute top-4 left-4 right-4 h-0.5 bg-surface-container-highest z-0"
-                      ></div>
-                      <div
-                        class="absolute top-4 left-4 w-1/2 h-0.5 bg-primary z-0"
-                      ></div>
-                      <div class="flex justify-between relative z-10">
-                        <!-- Step 1: Done -->
-                        <div class="flex flex-col items-center gap-sm">
-                          <div
-                            class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center border-4 border-surface-container-lowest"
-                          >
-                            <span class="material-symbols-outlined text-[16px]"
-                              >check</span
-                            >
-                          </div>
-                          <span
-                            class="font-label-md text-label-md text-on-surface"
-                            >Reçu</span
-                          >
-                        </div>
-                        <!-- Step 2: Active -->
-                        <div class="flex flex-col items-center gap-sm">
-                          <div
-                            class="w-8 h-8 rounded-full bg-surface-container-lowest border-4 border-primary text-primary flex items-center justify-center"
-                          >
-                            <span
-                              class="w-2 h-2 rounded-full bg-primary"
-                            ></span>
-                          </div>
-                          <span
-                            class="font-label-md text-label-md text-primary font-bold"
-                            >En diagnostic</span
-                          >
-                        </div>
-                        <!-- Step 3: Pending -->
-                        <div class="flex flex-col items-center gap-sm">
-                          <div
-                            class="w-8 h-8 rounded-full bg-surface-container-highest border-4 border-surface-container-lowest text-outline flex items-center justify-center"
-                          >
-                            <span class="material-symbols-outlined text-[16px]"
-                              >build</span
-                            >
-                          </div>
-                          <span class="font-label-md text-label-md text-outline"
-                            >Intervention</span
-                          >
-                        </div>
-                        <!-- Step 4: Pending -->
-                        <div class="flex flex-col items-center gap-sm">
-                          <div
-                            class="w-8 h-8 rounded-full bg-surface-container-highest border-4 border-surface-container-lowest text-outline flex items-center justify-center"
-                          >
-                            <span class="material-symbols-outlined text-[16px]"
-                              >task_alt</span
-                            >
-                          </div>
-                          <span class="font-label-md text-label-md text-outline"
-                            >Résolu</span
-                          >
-                        </div>
-                      </div>
-                    </div>
-                    <div
-                      class="mt-lg bg-surface-container p-md rounded-lg border border-outline-variant"
-                    >
-                      <p
-                        class="font-body-sm text-body-sm text-on-surface-variant flex items-start gap-sm"
-                      >
-                        <span
-                          class="material-symbols-outlined text-primary text-[20px]"
-                          >info</span
-                        >
-                        Une équipe technique a été assignée et est en route vers
-                        la localisation indiquée. Temps estimé: 45 min.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </section>
+             
             </div>
             <!-- Right Column: Quick Stats or Info -->
             <div class="flex flex-col gap-gutter">
@@ -543,149 +404,115 @@
                 </div>
               </div>
               <!-- Map Placeholder Widget -->
-              <div
-                class="bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm overflow-hidden flex-1 min-h-[200px] relative"
-              >
-                <div
-                  class="bg-cover bg-center w-full h-full absolute inset-0"
-                  data-alt="A highly detailed top-down view of a modern geographic information system map interface. The map displays a stylized urban grid in a high-contrast light mode aesthetic, with crisp grey roads on a very pale background. Several glowing red and blue markers indicate utility infrastructure nodes. The overall mood is technical, precise, and professional, typical of an enterprise dispatch dashboard."
-                  style="
-                    background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuAOn2zVewyIL5n_hxjulz4eEZb4IMvw9aMwtBXXMoD2Ct19ejRaEr9HyABq9bhE525iAkplU9a5_rWNUPKiOiT85wd-xcG7OwMzbUYU3VVWxtfZLWJ1QkeGn3_SboUkOJqS4LofBVuF6R05xMu4BmCk35aibRi8L4JI7XjJ3d8mRwzHGIhLU1p4mfi5LgZh16Xa2AS_Oa2CNWX1CtJYJ0wmxD6FxSQtJjrYqso7h3N_YEUFNRrVuzHvNsIRQytt3vR6HbfhPD_GRAcZ&quot;);
-                  "
-                ></div>
-                <div
-                  class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 to-transparent flex items-end p-md"
-                >
-                  <span
-                    class="font-label-md text-label-md text-on-surface font-bold bg-surface/80 backdrop-blur-sm px-2 py-1 rounded"
-                    >Zone de couverture actuelle</span
-                  >
-                </div>
+            
               </div>
             </div>
           </div>
-          <!-- History Table Section -->
-          <section
-            class="bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm overflow-hidden mt-sm"
-          >
-            <div
-              class="border-b border-outline-variant px-lg py-md bg-surface-container-lowest flex justify-between items-center"
-            >
-              <h3
-                class="font-headline-sm text-headline-sm font-bold text-on-surface"
-              >
-                Historique des déclarations
-              </h3>
-              <button
-                class="text-primary font-label-md text-label-md flex items-center gap-xs hover:bg-surface-container-high px-3 py-2 rounded-lg transition-colors"
-              >
-                <span class="material-symbols-outlined text-[18px]"
-                  >filter_list</span
-                >
-                Filtrer
-              </button>
-            </div>
-            <div class="overflow-x-auto">
-              <table class="w-full text-left border-collapse">
-                <thead>
-                  <tr
-                    class="bg-surface-container border-b border-outline-variant"
-                  >
-                    <th
-                      class="px-lg py-sm font-label-md text-label-md text-outline uppercase tracking-wider"
-                    >
-                      ID Incident
+         <!-- History Table Section -->
+<section
+    class="bg-surface-container-lowest border border-outline-variant rounded-xl shadow-sm overflow-hidden mt-sm"
+>
+    <div
+        class="border-b border-outline-variant px-lg py-md bg-surface-container-lowest flex justify-between items-center"
+    >
+        <h3
+            class="font-headline-sm text-headline-sm font-bold text-on-surface"
+        >
+            Historique des déclarations
+        </h3>
+
+        <button
+            class="text-primary font-label-md text-label-md flex items-center gap-xs hover:bg-surface-container-high px-3 py-2 rounded-lg transition-colors"
+        >
+            <span class="material-symbols-outlined text-[18px]">
+                history
+            </span>
+            Mes incidents
+        </button>
+    </div>
+
+    <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+
+            <thead>
+                <tr class="bg-surface-container border-b border-outline-variant">
+                    <th class="px-lg py-sm font-label-md text-label-md text-outline uppercase tracking-wider">
+                        ID Incident
                     </th>
-                    <th
-                      class="px-lg py-sm font-label-md text-label-md text-outline uppercase tracking-wider"
-                    >
-                      Date
+
+                    <th class="px-lg py-sm font-label-md text-label-md text-outline uppercase tracking-wider">
+                        Date
                     </th>
-                    <th
-                      class="px-lg py-sm font-label-md text-label-md text-outline uppercase tracking-wider"
-                    >
-                      Type
+
+                    <th class="px-lg py-sm font-label-md text-label-md text-outline uppercase tracking-wider">
+                        Catégorie
                     </th>
-                    <th
-                      class="px-lg py-sm font-label-md text-label-md text-outline uppercase tracking-wider"
-                    >
-                      Statut
+
+                    <th class="px-lg py-sm font-label-md text-label-md text-outline uppercase tracking-wider">
+                        Statut
                     </th>
-                  </tr>
-                </thead>
-                <tbody class="font-body-sm text-body-sm text-on-surface">
-                  <tr
-                    class="border-b border-surface-container-highest hover:bg-surface-container-lowest transition-colors h-[48px]"
-                  >
-                    <td
-                      class="px-lg py-sm font-code-sm text-on-surface-variant"
-                    >
-                      INC-2023-8102
+                </tr>
+            </thead>
+
+            <tbody class="font-body-sm text-body-sm text-on-surface">
+
+            @forelse($mesIncidents as $incident)
+
+                <tr class="border-b border-surface-container-highest hover:bg-surface-container-lowest transition-colors h-[48px]">
+
+                    <td class="px-lg py-sm font-code-sm text-on-surface-variant">
+                        #INC-{{ $incident->id_incident }}
                     </td>
-                    <td class="px-lg py-sm">05 Sep 2023</td>
-                    <td class="px-lg py-sm">Panne locale</td>
+
                     <td class="px-lg py-sm">
-                      <span
-                        class="bg-secondary-container text-on-secondary-container font-label-md text-[11px] px-2 py-1 rounded-full border border-outline-variant/30"
-                        >Résolu</span
-                      >
+                        {{ $incident->created_at->format('d/m/Y') }}
                     </td>
-                  </tr>
-                  <tr
-                    class="bg-surface-container/30 border-b border-surface-container-highest hover:bg-surface-container-lowest transition-colors h-[48px]"
-                  >
-                    <td
-                      class="px-lg py-sm font-code-sm text-on-surface-variant"
-                    >
-                      INC-2023-7934
-                    </td>
-                    <td class="px-lg py-sm">18 Aou 2023</td>
-                    <td class="px-lg py-sm">Équipement dégradé</td>
+
                     <td class="px-lg py-sm">
-                      <span
-                        class="bg-secondary-container text-on-secondary-container font-label-md text-[11px] px-2 py-1 rounded-full border border-outline-variant/30"
-                        >Résolu</span
-                      >
+                        {{ $incident->categorie->libelle_categorie ?? 'Sans catégorie' }}
                     </td>
-                  </tr>
-                  <tr
-                    class="border-b border-surface-container-highest hover:bg-surface-container-lowest transition-colors h-[48px]"
-                  >
-                    <td
-                      class="px-lg py-sm font-code-sm text-on-surface-variant"
-                    >
-                      INC-2023-7551
-                    </td>
-                    <td class="px-lg py-sm">02 Jul 2023</td>
-                    <td class="px-lg py-sm">Fluctuation tension</td>
+
                     <td class="px-lg py-sm">
-                      <span
-                        class="bg-secondary-container text-on-secondary-container font-label-md text-[11px] px-2 py-1 rounded-full border border-outline-variant/30"
-                        >Résolu</span
-                      >
+
+                        @if($incident->statut == 'En attente')
+
+                            <span class="bg-yellow-100 text-yellow-700 font-label-md text-[11px] px-2 py-1 rounded-full">
+                                En attente
+                            </span>
+
+                        @elseif($incident->statut == 'En Cours')
+
+                            <span class="bg-blue-100 text-blue-700 font-label-md text-[11px] px-2 py-1 rounded-full">
+                                En cours
+                            </span>
+
+                        @elseif($incident->statut == 'Résolu')
+
+                            <span class="bg-green-100 text-green-700 font-label-md text-[11px] px-2 py-1 rounded-full">
+                                Résolu
+                            </span>
+
+                        @endif
+
                     </td>
-                  </tr>
-                  <tr
-                    class="bg-surface-container/30 hover:bg-surface-container-lowest transition-colors h-[48px]"
-                  >
-                    <td
-                      class="px-lg py-sm font-code-sm text-on-surface-variant"
-                    >
-                      INC-2023-7120
+
+                </tr>
+
+            @empty
+
+                <tr>
+                    <td colspan="4" class="text-center py-8 text-outline">
+                        Vous n'avez encore déclaré aucun incident.
                     </td>
-                    <td class="px-lg py-sm">14 Jun 2023</td>
-                    <td class="px-lg py-sm">Panne locale</td>
-                    <td class="px-lg py-sm">
-                      <span
-                        class="bg-secondary-container text-on-secondary-container font-label-md text-[11px] px-2 py-1 rounded-full border border-outline-variant/30"
-                        >Résolu</span
-                      >
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </section>
+                </tr>
+
+            @endforelse
+
+            </tbody>
+
+        </table>
+    </div>
+</section>
         </div>
       </main>
     </div>

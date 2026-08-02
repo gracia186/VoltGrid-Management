@@ -27,6 +27,15 @@ public function categorie()
     'id_categorie',
     'latitude',
     'longitude',
+    'nom_declarant',
+    'prenom_declarant',
+    'telephone_declarant',
+    'id_agent',
+    'reference_invite',
 ];
+public function agent()
+{
+    return $this->belongsTo(Utilisateurs::class, 'id_agent', 'id_utilisateur');
+}
 
 }

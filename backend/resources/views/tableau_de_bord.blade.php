@@ -3,7 +3,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <title>SafetyTrack - Dashboard Administrateur</title>
 <!-- Google Fonts: Inter -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <!-- Material Symbols -->
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
@@ -14,55 +14,38 @@
             darkMode: "class",
             theme: {
                 extend: {
-                    "colors": {
-                        "surface": "#f9f9ff",
-                        "surface-bright": "#f9f9ff",
-                        "surface-tint": "#0053db",
-                        "surface-container-highest": "#d8e3fb",
-                        "surface-container-low": "#f0f3ff",
-                        "on-primary-fixed-variant": "#003ea8",
-                        "secondary-fixed-dim": "#b7c8e1",
-                        "outline": "#737686",
-                        "error": "#ba1a1a",
-                        "surface-variant": "#d8e3fb",
-                        "on-tertiary-container": "#eff1f3",
-                        "primary-container": "#2563eb",
-                        "outline-variant": "#c3c6d7",
-                        "on-secondary-fixed-variant": "#38485d",
-                        "on-error-container": "#93000a",
-                        "tertiary-container": "#6b6e70",
-                        "inverse-primary": "#b4c5ff",
-                        "on-primary-fixed": "#00174b",
-                        "on-surface": "#111c2d",
-                        "primary-fixed-dim": "#b4c5ff",
-                        "inverse-surface": "#263143",
-                        "on-secondary-fixed": "#0b1c30",
-                        "secondary": "#505f76",
-                        "secondary-fixed": "#d3e4fe",
-                        "error-container": "#ffdad6",
-                        "background": "#f9f9ff",
-                        "on-background": "#111c2d",
-                        "secondary-container": "#d0e1fb",
-                        "on-error": "#ffffff",
-                        "on-tertiary-fixed-variant": "#444749",
-                        "primary": "#004ac6",
-                        "surface-container-lowest": "#ffffff",
-                        "on-secondary": "#ffffff",
-                        "surface-dim": "#cfdaf2",
-                        "on-tertiary-fixed": "#191c1e",
-                        "tertiary": "#525657",
-                        "on-surface-variant": "#434655",
-                        "on-tertiary": "#ffffff",
-                        "surface-container-high": "#dee8ff",
-                        "tertiary-fixed": "#e0e3e5",
-                        "surface-container": "#e7eeff",
-                        "on-secondary-container": "#54647a",
-                        "inverse-on-surface": "#ecf1ff",
-                        "primary-fixed": "#dbe1ff",
-                        "tertiary-fixed-dim": "#c4c7c9",
-                        "on-primary-container": "#eeefff",
-                        "on-primary": "#ffffff"
-                    },
+                   "colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
                     "borderRadius": {
                         "DEFAULT": "0.25rem",
                         "lg": "0.5rem",
@@ -81,13 +64,13 @@
                         "md": "1rem"
                     },
                     "fontFamily": {
-                        "headline-sm": ["Inter"],
-                        "headline-md": ["Inter"],
-                        "display-lg": ["Inter"],
-                        "body-md": ["Inter"],
-                        "label-md": ["Inter"],
-                        "display-lg-mobile": ["Inter"],
-                        "body-lg": ["Inter"]
+                        "headline-sm": ["Poppins"],
+                        "headline-md": ["Poppins"],
+                        "display-lg": ["Poppins"],
+                        "body-md": ["Poppins"],
+                        "label-md": ["Poppins"],
+                        "display-lg-mobile": ["Poppins"],
+                        "body-lg": ["Poppins"]
                     },
                     "fontSize": {
                         "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
@@ -129,61 +112,91 @@
 </head>
 <body class="text-on-surface bg-surface">
 <!-- Fixed Sidebar -->
-<aside class="fixed left-0 top-0 h-screen w-sidebar-width bg-surface-container-lowest shadow-sm flex flex-col py-xl z-50">
-<div class="px-lg mb-xl flex items-center gap-md">
-<div class="w-10 h-10 bg-primary-container rounded-lg flex items-center justify-center">
-<span class="material-symbols-outlined text-on-primary-container" style="font-variation-settings: 'FILL' 1;">bolt</span>
-</div>
-<div>
-<h1 class="font-headline-md text-headline-md font-bold text-primary">GridAlert</h1>
-<p class="text-label-md font-label-md text-outline uppercase tracking-wider">Admin Console</p>
-</div>
-</div>
-<nav class="flex-1 px-sm space-y-xs overflow-y-auto no-scrollbar">
-<!-- Tableu de Bord (Active) -->
-<a class="flex items-center gap-md bg-secondary-container text-on-secondary-container border-l-4 border-primary px-lg py-md transition-all cursor-pointer hover:bg-surface-container-low" href="#">
-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
-<span class="font-body-md text-body-md font-semibold">Tableau de Bord</span>
-</a>
+ <!-- Fixed Sidebar -->
+<!-- Fixed Sidebar -->
+<!-- Fixed Sidebar -->
+<aside class="fixed top-0 left-0 h-screen w-sidebar-width bg-surface-container-lowest border-r border-outline-variant shadow-lg flex flex-col z-50">
 
-<a class="flex items-center gap-md text-on-surface-variant px-lg py-md transition-colors cursor-pointer hover:bg-surface-container-low group" href="/gestion-des-categories">
-<span class="material-symbols-outlined group-hover:text-primary">category</span>
-<span class="font-body-md text-body-md">Catégories</span>
-</a>
-<a class="flex items-center gap-md text-on-surface-variant px-lg py-md transition-colors cursor-pointer hover:bg-surface-container-low group" href="/gestion-des-utilisateurs">
-<span class="material-symbols-outlined group-hover:text-primary">group</span>
-<span class="font-body-md text-body-md">Utilisateurs</span>
-</a><a class="flex items-center gap-md text-on-surface-variant px-lg py-md transition-colors cursor-pointer hover:bg-surface-container-low group" href="/gestion-des-agents">
-<span class="material-symbols-outlined group-hover:text-primary">badge</span>
-<span class="font-body-md text-body-md">Agents</span>
-</a>
+    <!-- Logo -->
+    <div class="px-xl py-xl border-b border-outline-variant">
+        <h1 class="font-headline-md text-headline-md text-primary font-bold">
+            SBEE Alert
+        </h1>
+        <p class="text-label-md text-on-surface-variant uppercase">
+            Administration
+        </p>
+    </div>
 
- <a
-  href="/profil-administrateur"
-  class="flex items-center gap-md px-md py-sm rounded-lg hover:bg-surface-container-high dark:hover:bg-surface-container-highest transition-colors text-gray-700 no-underline group"
->
-    <span
-        class="material-symbols-outlined"
-        data-icon="account_circle"
-        style="font-variation-settings:'FILL' 1"
-    >
-        account_circle
-    </span>
-    <span>Profile</span>
+    <!-- Navigation -->
+    <nav class="flex-1 py-lg px-md space-y-2">
+
+        <!-- Tableau de bord -->
+        <a href="{{ route('tableau-de-bord') }}"
+            class="flex items-center gap-md px-md py-3 rounded-lg transition
+            {{ request()->routeIs('tableau-de-bord') ? 'bg-primary text-white' : 'text-on-surface-variant hover:bg-surface-container-low' }}">
+            <span class="material-symbols-outlined">dashboard</span>
+            <span>Tableau de bord</span>
+        </a>
+
+        <!-- Catégories -->
+        <a href="/gestion-des-categories"
+            class="flex items-center gap-md px-md py-3 rounded-lg transition
+            {{ request()->is('gestion-des-categories*') ? 'bg-primary text-white' : 'text-on-surface-variant hover:bg-surface-container-low' }}">
+            <span class="material-symbols-outlined">category</span>
+            <span>Catégories</span>
+        </a>
+
+        <!-- Agents -->
+        <a href="{{ route('agents.index') }}"
+            class="flex items-center gap-md px-md py-3 rounded-lg transition
+            {{ request()->routeIs('agents.*') ? 'bg-primary text-white' : 'text-on-surface-variant hover:bg-surface-container-low' }}">
+            <span class="material-symbols-outlined">engineering</span>
+            <span>Agents</span>
+        </a>
+
+        <!-- Utilisateurs -->
+        <a href="{{ route('utilisateurs.index') }}"
+            class="flex items-center gap-md px-md py-3 rounded-lg transition
+            {{ request()->routeIs('utilisateurs.*') ? 'bg-primary text-white' : 'text-on-surface-variant hover:bg-surface-container-low' }}">
+            <span class="material-symbols-outlined">groups</span>
+            <span>Utilisateurs</span>
+        </a>
+
+        <!-- Profil -->
+        <a href="{{ route('admin.profil') }}"
+            class="flex items-center gap-md px-md py-3 rounded-lg transition
+            {{ request()->routeIs('admin.profil') ? 'bg-primary text-white' : 'text-on-surface-variant hover:bg-surface-container-low' }}">
+            <span class="material-symbols-outlined">person</span>
+            <span>Mon profil</span>
+        </a>
+
+    </nav>
+
+    <!-- Déconnexion -->
+    <div class="p-md border-t border-outline-variant">
+
+        <form action="{{ route('deconnexion') }}" method="POST">
+            @csrf
+
+            <button type="submit"
+                class="w-full flex items-center gap-md px-md py-3 rounded-lg text-red-600 hover:bg-red-50 transition">
+
+                <span class="material-symbols-outlined">
+                    logout
+                </span>
+
+                <span>Déconnexion</span>
+
+            </button>
+
+        </form>
+
+    </div>
+
+</aside>
+
+
 </a>
-</nav>
-<div class="px-sm mt-auto border-t border-outline-variant pt-md">
-<form action="{{ route('deconnexion') }}" method="POST">
-@csrf
-  <button 
-      type="submit"
-      class="w-full flex items-center gap-md px-md py-sm rounded-lg text-secondary font-body-md hover:bg-surface-container-high transition-colors"
-  >
-      <span class="material-symbols-outlined">logout</span>
-      <span>Déconnexion</span>
-  </button>
-</a>
-</form>
 </div>
 </aside>
 <!-- Top Bar -->
@@ -355,11 +368,21 @@
 
 <tr class="hover:bg-surface-container-low transition-colors group">
 
-    <td class="px-lg py-md">
-        <span class="font-body-md font-bold text-primary">
-            #INC-{{ $incident->id_utilisateur }}
-        </span>
-    </td>
+   <td class="px-lg py-md">
+    <span class="font-body-md font-bold text-primary">
+
+        @if($incident->id_utilisateur)
+
+            #CLI-{{ $incident->id_utilisateur }}
+
+        @else
+
+            {{ $incident->reference_invite }}
+
+        @endif
+
+    </span>
+</td>
 
     <td class="px-lg py-md">
         <div class="flex items-center gap-sm">
@@ -369,7 +392,17 @@
             </div>
 
             <span class="font-body-md text-on-surface">
-                {{ $incident->utilisateur->nom ?? 'Inconnu' }}
+              @if($incident->id_utilisateur)
+
+    {{ $incident->utilisateur->nom }}
+    {{ $incident->utilisateur->prenom }}
+
+@else
+
+    {{ $incident->nom_declarant }}
+    {{ $incident->prenom_declarant }}
+
+@endif
             </span>
 
         </div>
@@ -457,6 +490,10 @@
                     delete
                 </span>
             </button>
+                <a href="{{ route('incidents.affecter.agent', $incident->id_incident) }}"
+                class="text-blue-600 hover:text-blue-800">
+                    👤
+                </a>
             </form>
 
         </div>
@@ -553,9 +590,21 @@
                 <p class="text-body-md text-on-surface">
 
                     Nouvel incident signalé par 
-                    <span class="font-bold">
-                        {{ $activite->utilisateur->nom ?? 'Utilisateur inconnu' }}
-                    </span>
+                   <span class="font-bold">
+
+    @if($activite->utilisateur)
+
+        {{ $activite->utilisateur->nom }}
+        {{ $activite->utilisateur->prenom }}
+
+    @else
+
+        {{ $activite->nom_declarant }}
+        {{ $activite->prenom_declarant }}
+
+    @endif
+
+</span>
 
                     <span class="block text-xs text-outline">
                         {{ $activite->created_at->diffForHumans() }}
@@ -592,6 +641,29 @@
             </div>
 
             @endforeach
+            @foreach($actionsAgent as $action)
+
+<div class="flex gap-md">
+
+    <span class="mt-1 w-2 h-2 bg-blue-600 rounded-full flex-shrink-0"></span>
+
+    <p class="text-body-md text-on-surface">
+
+        {{ $action->action }}
+
+        <span class="block text-xs text-outline">
+            Par
+            <span class="font-bold">
+                {{ $action->agent->nom ?? 'Agent technique' }}
+            </span>
+            · {{ $action->created_at->diffForHumans() }}
+        </span>
+
+    </p>
+
+</div>
+
+@endforeach
 
 
         </div>

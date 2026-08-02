@@ -5,7 +5,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>VoltManage Admin - Gestion des catégories</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
@@ -13,54 +13,38 @@
         darkMode: "class",
         theme: {
           extend: {
-            "colors": {
-                    "surface-container-high": "#dce9ff",
-                    "on-tertiary-container": "#98805d",
-                    "on-tertiary-fixed": "#271901",
-                    "surface-container-low": "#eff4ff",
-                    "secondary-fixed-dim": "#adc6ff",
-                    "secondary-fixed": "#d8e2ff",
-                    "tertiary-container": "#271901",
-                    "surface-dim": "#cbdbf5",
-                    "on-surface-variant": "#45464d",
-                    "surface-container": "#e5eeff",
-                    "on-secondary-fixed-variant": "#004395",
-                    "surface-container-lowest": "#ffffff",
-                    "tertiary": "#000000",
-                    "secondary-container": "#2170e4",
-                    "background": "#f8f9ff",
-                    "surface-bright": "#f8f9ff",
-                    "surface-variant": "#d3e4fe",
-                    "on-secondary": "#ffffff",
-                    "on-error-container": "#93000a",
-                    "error-container": "#ffdad6",
-                    "primary-fixed-dim": "#bec6e0",
-                    "primary-fixed": "#dae2fd",
-                    "tertiary-fixed": "#fcdeb5",
-                    "surface-container-highest": "#d3e4fe",
-                    "inverse-primary": "#bec6e0",
-                    "secondary": "#0058be",
-                    "on-primary": "#ffffff",
-                    "on-primary-fixed": "#131b2e",
-                    "on-tertiary": "#ffffff",
-                    "inverse-on-surface": "#eaf1ff",
-                    "error": "#ba1a1a",
-                    "outline-variant": "#c6c6cd",
-                    "on-secondary-container": "#fefcff",
-                    "on-background": "#0b1c30",
-                    "on-secondary-fixed": "#001a42",
-                    "on-primary-container": "#7c839b",
-                    "inverse-surface": "#213145",
-                    "primary": "#000000",
-                    "surface-tint": "#565e74",
-                    "on-surface": "#0b1c30",
-                    "tertiary-fixed-dim": "#dec29a",
-                    "on-error": "#ffffff",
-                    "surface": "#f8f9ff",
-                    "outline": "#76777d",
-                    "on-tertiary-fixed-variant": "#574425",
-                    "on-primary-fixed-variant": "#3f465c"
-            },
+"colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
             "borderRadius": {
                     "DEFAULT": "0.25rem",
                     "lg": "0.5rem",
@@ -139,7 +123,7 @@
 <!-- Fixed Side Navigation Shell -->
 <aside class="fixed left-0 top-0 h-screen w-[280px] z-40 bg-surface-container-lowest border-r border-outline-variant shadow-sm flex flex-col py-lg px-md h-full">
 <div class="mb-xl px-sm">
-<h1 class="font-headline-md text-headline-md text-primary font-bold">GridAlert</h1>
+<h1 class="font-headline-md text-headline-md text-primary font-bold">SBEE Alert</h1>
 <p class="font-label-caps text-label-caps text-on-surface-variant">Electrical Systems</p>
 </div>
 <nav class="flex-1 space-y-1">

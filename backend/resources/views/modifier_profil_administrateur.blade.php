@@ -7,7 +7,7 @@
     <title>Modifier mon profil - GridAlert</title>
     <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Hanken+Grotesk:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Hanken+Grotesk:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
       rel="stylesheet"
     />
     <link
@@ -15,7 +15,7 @@
       rel="stylesheet"
     />
     <link
-      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=Inter:wght@100..900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=Poppins:wght@100..900&display=swap"
       rel="stylesheet"
     />
     <script id="tailwind-config">
@@ -23,55 +23,38 @@
         darkMode: "class",
         theme: {
           extend: {
-            colors: {
-              "on-tertiary-fixed-variant": "#564427",
-              "secondary-container": "#2170e4",
-              "on-primary": "#ffffff",
-              "primary-fixed": "#d8e3fb",
-              "on-tertiary-container": "#a38c6a",
-              "error-container": "#ffdad6",
-              background: "#f7f9fb",
-              "surface-tint": "#545f73",
-              "surface-bright": "#f7f9fb",
-              outline: "#75777d",
-              "on-secondary-fixed": "#001a42",
-              "surface-container-lowest": "#ffffff",
-              "on-secondary-container": "#fefcff",
-              surface: "#f7f9fb",
-              "inverse-surface": "#2d3133",
-              primary: "#091426",
-              "primary-container": "#1e293b",
-              "surface-container-low": "#f2f4f6",
-              "tertiary-fixed": "#fadfb8",
-              "on-primary-fixed-variant": "#3c475a",
-              "on-error": "#ffffff",
-              "secondary-fixed": "#d8e2ff",
-              secondary: "#0058be",
-              "secondary-fixed-dim": "#adc6ff",
-              "on-surface": "#191c1e",
-              "tertiary-container": "#35260c",
-              "on-secondary-fixed-variant": "#004395",
-              "tertiary-fixed-dim": "#ddc39d",
-              "inverse-primary": "#bcc7de",
-              "on-secondary": "#ffffff",
-              "outline-variant": "#c5c6cd",
-              "on-error-container": "#93000a",
-              "on-tertiary-fixed": "#271902",
-              "on-background": "#191c1e",
-              "surface-variant": "#e0e3e5",
-              "surface-dim": "#d8dadc",
-              error: "#ba1a1a",
-              "primary-fixed-dim": "#bcc7de",
-              "on-tertiary": "#ffffff",
-              tertiary: "#1e1200",
-              "on-primary-fixed": "#111c2d",
-              "surface-container-highest": "#e0e3e5",
-              "on-primary-container": "#8590a6",
-              "surface-container-high": "#e6e8ea",
-              "surface-container": "#eceef0",
-              "on-surface-variant": "#45474c",
-              "inverse-on-surface": "#eff1f3",
-            },
+          "colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
             borderRadius: {
               DEFAULT: "0.125rem",
               lg: "0.25rem",
@@ -89,13 +72,13 @@
               "margin-desktop": "32px",
             },
             fontFamily: {
-              "body-md": ["Inter"],
+              "body-md": ["Poppins"],
               "headline-sm": ["Hanken Grotesk"],
-              "label-sm": ["Inter"],
-              "body-lg": ["Inter"],
+              "label-sm": ["Poppins"],
+              "body-lg": ["Poppins"],
               "display-lg-mobile": ["Hanken Grotesk"],
-              "body-sm": ["Inter"],
-              "label-md": ["Inter"],
+              "body-sm": ["Poppins"],
+              "label-md": ["Poppins"],
               "headline-md": ["Hanken Grotesk"],
               "display-lg": ["Hanken Grotesk"],
             },

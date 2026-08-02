@@ -5,63 +5,46 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Modifier la catégorie - GridAlert</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700&family=Poppins:wght@400;500;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=Inter:wght@100..900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=Poppins:wght@100..900&display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
         tailwind.config = {
             darkMode: "class",
             theme: {
                 extend: {
-                    "colors": {
-                        "on-secondary-container": "#fefcff",
-                        "surface-container": "#eceef0",
-                        "on-secondary": "#ffffff",
-                        "primary": "#091426",
-                        "secondary-fixed": "#d8e2ff",
-                        "on-tertiary-fixed-variant": "#564427",
-                        "tertiary-fixed": "#fadfb8",
-                        "surface-container-low": "#f2f4f6",
-                        "surface-container-lowest": "#ffffff",
-                        "tertiary-fixed-dim": "#ddc39d",
-                        "surface-tint": "#545f73",
-                        "on-surface-variant": "#45474c",
-                        "on-error": "#ffffff",
-                        "on-background": "#191c1e",
-                        "tertiary-container": "#35260c",
-                        "error": "#ba1a1a",
-                        "on-tertiary-container": "#a38c6a",
-                        "surface-variant": "#e0e3e5",
-                        "outline": "#75777d",
-                        "on-primary-container": "#8590a6",
-                        "background": "#f7f9fb",
-                        "on-secondary-fixed": "#001a42",
-                        "on-tertiary": "#ffffff",
-                        "inverse-surface": "#2d3133",
-                        "surface": "#f7f9fb",
-                        "error-container": "#ffdad6",
-                        "surface-container-high": "#e6e8ea",
-                        "on-tertiary-fixed": "#271902",
-                        "on-secondary-fixed-variant": "#004395",
-                        "surface-bright": "#f7f9fb",
-                        "secondary": "#0058be",
-                        "on-primary-fixed": "#111c2d",
-                        "surface-dim": "#d8dadc",
-                        "surface-container-highest": "#e0e3e5",
-                        "inverse-primary": "#bcc7de",
-                        "secondary-container": "#2170e4",
-                        "outline-variant": "#c5c6cd",
-                        "on-primary-fixed-variant": "#3c475a",
-                        "tertiary": "#1e1200",
-                        "on-surface": "#191c1e",
-                        "primary-container": "#1e293b",
-                        "inverse-on-surface": "#eff1f3",
-                        "on-primary": "#ffffff",
-                        "secondary-fixed-dim": "#adc6ff",
-                        "primary-fixed-dim": "#bcc7de",
-                        "primary-fixed": "#d8e3fb",
-                        "on-error-container": "#93000a"
-                    },
+                   "colors": {
+    "primary": "#ed1f24",
+    "primary-container": "#ed1f24",
+    "on-primary": "#ffffff",
+
+    "secondary": "#ed1f24",
+    "secondary-container": "#ed1f24",
+    "on-secondary": "#ffffff",
+
+    "tertiary": "#00cc66",
+    "tertiary-container": "#00cc66",
+    "on-tertiary": "#ffffff",
+
+    "info": "#3b5998",
+
+    "background": "#ffffff",
+    "surface": "#ffffff",
+    "surface-container-lowest": "#ffffff",
+
+    "surface-container-low": "#f5f5f5",
+    "surface-container": "#c0c0c0",
+    "surface-container-high": "#999999",
+
+    "on-surface": "#000000",
+    "on-surface-variant": "#555555",
+
+    "outline": "#c0c0c0",
+    "outline-variant": "#c0c0c0",
+
+    "error": "#ed1f24",
+    "on-error": "#ffffff"
+},
                     "borderRadius": {
                         "DEFAULT": "0.125rem",
                         "lg": "0.25rem",
@@ -81,11 +64,11 @@
                     "fontFamily": {
                         "headline-md": ["Hanken Grotesk"],
                         "display-lg": ["Hanken Grotesk"],
-                        "body-sm": ["Inter"],
-                        "label-md": ["Inter"],
-                        "label-sm": ["Inter"],
-                        "body-md": ["Inter"],
-                        "body-lg": ["Inter"],
+                        "body-sm": ["Poppins"],
+                        "label-md": ["Poppins"],
+                        "label-sm": ["Poppins"],
+                        "body-md": ["Poppins"],
+                        "body-lg": ["Poppins"],
                         "headline-sm": ["Hanken Grotesk"]
                     }
                 }
@@ -94,7 +77,7 @@
     </script>
 <style>
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Poppins', sans-serif;
             background-color: #f8fafc; /* Slate 50 from Style Guidance */
         }
         h1, h2, h3 {

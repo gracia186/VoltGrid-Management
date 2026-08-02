@@ -16,5 +16,7 @@ class Categories extends Model
             'nom',
             'libelle_categorie'
         ];
+        protected $table = 'categories';
+        public $timestamps = false;
 
 }

@@ -121,6 +121,9 @@ public function authentifier(Request $request)
     if ($utilisateur->role == 'admin') {
         return redirect('/tableau-de-bord');
     }
+    if ($utilisateur->role == 'agent') {
+    return redirect('/tableau-de-bord-agent-technique');
+}
 
     return back()->withErrors([
         'role' => 'Rôle inconnu.'
@@ -140,6 +143,28 @@ public function destroy($id)
 
     return redirect('/gestion-des-utilisateurs')
         ->with('success', 'Utilisateur supprimé avec succès.');
+}
+public function updateProfil(Request $request)
+{
+
+  
+    $request->validate([
+        'nom' => 'required',
+        'prenom' => 'required',
+        'email' => 'required|email',
+    ]);
+    
+
+
+    $utilisateur = Auth::user();
+
+    $utilisateur->nom = $request->nom;
+    $utilisateur->prenom = $request->prenom;
+    $utilisateur->email = $request->email;
+
+    $utilisateur->save();
+
+    return redirect()->back()->with('success', 'Profil mis à jour avec succès.');
 }
 }
 
