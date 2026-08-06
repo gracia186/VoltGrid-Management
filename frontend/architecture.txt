@@ -1,0 +1,86 @@
+Structure du dossier
+Le num‚ro de s‚rie du volume est 00000087 8AA9:DB18
+C:\LARAGON\WWW\GRIDALERT\FRONTEND\SRC
+³   App.css
+³   App.jsx
+³   index.css
+³   main.jsx
+³   
+ÃÄÄÄassets
+³       hero.png
+³       react.svg
+³       vite.svg
+³       
+ÃÄÄÄcomponents
+³   ÃÄÄÄcommon
+³   ³       CTASection.jsx
+³   ³       FeatureCard.jsx
+³   ³       FeaturesSection.jsx
+³   ³       HeroSection.jsx
+³   ³       
+³   ÃÄÄÄdashboard
+³   ³       StatCard.jsx
+³   ³       
+³   ÃÄÄÄforms
+³   ÃÄÄÄlayout
+³   ³       Footer.jsx
+³   ³       Navbar.jsx
+³   ³       Sidebar.jsx
+³   ³       Topbar.jsx
+³   ³       
+³   ÃÄÄÄresponsable
+³   ³       AssignmentModal.jsx
+³   ³       IncidentTable.jsx
+³   ³       StatCard.jsx
+³   ³       TechnicianList.jsx
+³   ³       
+³   ÀÄÄÄui
+³           Button.jsx
+³           
+ÃÄÄÄcontext
+ÃÄÄÄhooks
+ÃÄÄÄlayouts
+³       AuthLayout.jsx
+³       DashboardLayout.jsx
+³       PublicLayout.jsx
+³       
+ÃÄÄÄpages
+³   ÃÄÄÄadmin
+³   ³       Dashboard.jsx
+³   ³       Incidents.jsx
+³   ³       Profile.jsx
+³   ³       Technicians.jsx
+³   ³       Users.jsx
+³   ³       
+³   ÃÄÄÄclient
+³   ³       CreateIncident.jsx
+³   ³       Dashboard.jsx
+³   ³       IncidentDetails.jsx
+³   ³       MyIncidents.jsx
+³   ³       Profile.jsx
+³   ³       
+³   ÃÄÄÄerrors
+³   ³       Forbidden.jsx
+³   ³       NotFound.jsx
+³   ³       
+³   ÃÄÄÄpublic
+³   ³       ForgotPassword.jsx
+³   ³       Home.jsx
+³   ³       Login.jsx
+³   ³       Register.jsx
+³   ³       ResetPassword.jsx
+³   ³       
+³   ÀÄÄÄresponsable
+³           Affectations.jsx
+³           Dashboard.jsx
+³           IncidentDetails.jsx
+³           Incidents.jsx
+³           Interventions.jsx
+³           Profile.jsx
+³           Reports.jsx
+³           
+ÃÄÄÄroutes
+³       AppRoutes.jsx
+³       
+ÃÄÄÄservices
+ÀÄÄÄutils
